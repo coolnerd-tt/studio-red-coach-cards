@@ -12491,6 +12491,2154 @@
       ],
       "source_file": "STUDIO RED HIIT Programming November 2026.pdf p.30",
       "cardio_note": "Aerobic focus with longer rest. Can you have a higher easy pace with the small increases in intensity and then finish off with a big Mod to Max!"
+    },
+    {
+      "date": "2026-12-01",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Worlds Greatest Stretch",
+        "Standing Quad Stretch",
+        "Alt. Leg Sweep",
+        "Squat Hop"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 4 rounds"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Goblet Dropstep Squat",
+          "reps": "15 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Push Up Incline",
+          "reps": "15 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Supinating Biceps Curl",
+          "reps": "15 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Crunches on Bench",
+          "reps": "15 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB American Swing",
+          "reps": "15 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Row in Gorilla",
+          "reps": "15 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Triceps Extension",
+          "reps": "15 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Skater Hops",
+          "reps": "15 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.2",
+      "cardio_note": "CARDIO NOTES: Four short, all-out sprints with long easy breaks train your phosphocreatine system, the body's instant fuel, so go 100% (a 9/10) and use the Easy to truly recover. Challenge them to make the last Max as fast as the first."
+    },
+    {
+      "date": "2026-12-02",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Bodyweight Cossack Squat",
+        "Elbow to Instep w/ inside hand",
+        "reach",
+        "Down Dog to Side Plank"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 2 rounds"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Reverse Lunge with Rotation alt.",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Shoulder Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "SL Bench Hops Hand Supported",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX 3 Way Row",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Woodchop",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Squat Jacks",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.3"
+    },
+    {
+      "date": "2026-12-03",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Bodyweight Cossack Squat",
+        "Inchworm",
+        "Overhead Squat",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 3 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB SL RDL",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Row in Gorilla",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Skull Crusher on Incline Bench",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Deadstop Swing",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Seated Lat Pull",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Power Slam with Hop",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.4",
+      "cardio_note": "Challenging working recovery. Keep moderate pace at a level you can add back into Hard effort. Use the first time through to get a feel for what your speeds should be for 2nd and 3rd time."
+    },
+    {
+      "date": "2026-12-04",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Bootstrapper",
+        "Elbow to Instep Alt.",
+        "Bodyweight Curtsy Lunge",
+        "Explosive Jacks"
+      ],
+      "cardio": [
+        {
+          "time": "1:30",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":45",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 3 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Racked Side Lunge",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Chest Fly to Chest Press",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Plank w/ Shoulder Tap",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Long Stance RDL",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Row In Lunge",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Wave Squat",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.5",
+      "cardio_note": "Two rounds of steady work with a hard push in the middle build your aerobic engine, so keep the Moderates at a 7/10 where you can speak in short sentences and use the Easy to reset. Challenge them to hit the second wave at the same pace as the first, standing tall with relaxed shoulders and quick, light steps."
+    },
+    {
+      "date": "2026-12-05",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Around the World Lunge",
+        "Downward Dog w/ foot pedal",
+        "Bodyweight Good Morning",
+        "Ali Shuffle"
+      ],
+      "cardio": [
+        {
+          "time": "2:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 2 rounds"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Explosive Bench Press Up",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Dbl Snatch",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Alt. Curtsy Lunge",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB 2 Hand Squat Clean",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Over shoulder Toss to Burpee",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Standing Rollout",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.6",
+      "cardio_note": "Steady minutes with one hard minute in each round train your aerobic (oxygen-powered) engine to push and then settle back down, with Moderates at a 7/10 and the Hard at an 8/10. Challenge them to finish the last Moderate at the same pace as the first, landing under the hips and breathing in a steady rhythm."
+    },
+    {
+      "date": "2026-12-06",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Bodyweight Cossack Squat",
+        "Inchworm",
+        "Overhead Squat",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Hard 6/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": ":45",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "rounds": "× 4 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Chest Press to Pullover",
+          "reps": "LADDER 8→3",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Bird Dog Row",
+          "reps": "LADDER 8→3",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Box Jump",
+          "reps": "LADDER 8→3",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Curtsy Lunge 1arm",
+          "reps": "LADDER 8→3",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Deadlift to High Pull",
+          "reps": "LADDER 8→3",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Oblique Crunch",
+          "reps": "LADDER 8→3",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.7",
+      "cardio_note": "Four longer:45 all-out sprints, so start fast and hold your speed through the final 15 seconds. The big recoveries refill your phosphocreatine (instant-fuel) system, so challenge them to finish as strong as they started."
+    },
+    {
+      "date": "2026-12-07",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Bootstrapper",
+        "Elbow to Instep Alt.",
+        "Bodyweight Curtsy Lunge",
+        "Explosive Jacks"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 6 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Squat to Press",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Crossover Y Raise",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB RDL",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Plank Thrust",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB American Swing",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Tactical Lunge",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Ab Tuck",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Rainbow Slam in Iso Split Squat",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.8",
+      "cardio_note": "Try to touch each MyZone color during each interval. Coach members to use the numbers on the instant speed keypad to switch between speeds faster."
+    },
+    {
+      "date": "2026-12-08",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Around the World Lunge",
+        "Downward Dog w/ foot pedal",
+        "Bodyweight Good Morning",
+        "Ali Shuffle"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "rounds": "× 3 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Cossack Squat – alt.",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Spider Push Up – alt.",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Flutter Kicks on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Sumo Squat to Squat Jump",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Push Up to T Stand",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Row to Biceps Curl",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.9",
+      "cardio_note": "Cardio on EMOM with the weights. Coach everyone together. Elevate energy in lost minutes of blocks and especially last round of the workout!"
+    },
+    {
+      "date": "2026-12-09",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Bodyweight Cossack Squat",
+        "Inchworm",
+        "Overhead Squat",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 2 rounds"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB SL Hip Thrust",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Dbl. DB Clean & Press",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "2way Leg Raises on Bench",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB 2 Hand Stepping Clean",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Racked Split Squat",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Plank Walk",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.10",
+      "cardio_note": "Two big sets with a long Easy in the middle train your anaerobic glycolysis system (the burn), so go hard at an 8/10 in both sets and use the Easy to recover. Challenge them to make the Hards in the second set as strong as the first."
+    },
+    {
+      "date": "2026-12-10",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Bootstrapper",
+        "Elbow to Instep Alt.",
+        "Bodyweight Curtsy Lunge",
+        "Explosive Jacks",
+        "12/10/2026 - Complete the following stations for 9 mins each, coaching all"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":45",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Rev. Lunge to Step Up Alt.",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Biceps Curl",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Devils Press 1 Arm",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "SL Ball Slam",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Deadlift to Squat Jump",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX I-Y-T",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.11",
+      "cardio_note": "Pyramid: the Hards build from:30 up to 1:00 and then a big MAX to cap things off, working your anaerobic glycolysis system (the burn) at an 8/10 with steady Moderates between. Challenge them to hit top speed at the 1:00 peak."
+    },
+    {
+      "date": "2026-12-11",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Around the World Lunge",
+        "Downward Dog w/ foot pedal",
+        "Bodyweight Good Morning",
+        "Ali Shuffle"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "rounds": "× 2 rounds"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Fitband Row to External Rotation",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Man Maker",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "V-Up Hold",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Tactical Lunge Alt.",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Ground to Overhead",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX High Row",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.12",
+      "cardio_note": "Match the EMOM: the effort changes every minute – Easy (6/10), Moderate (7/10), Hard (8/10) – three times and last one finishing with a MAX! Building your aerobic engine and the ability to change gears. Challenge them to change right on the minute, staying tall and relaxed so each change feels smooth."
+    },
+    {
+      "date": "2026-12-12",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Bodyweight Cossack Squat",
+        "Inchworm",
+        "Overhead Squat",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": ":45",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":45",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "rounds": "× 4 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Side Lunge to Press",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Superman on Bench",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Sit Up & Reach",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball SL Slam",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Inverted Row",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Split Jump",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.13",
+      "cardio_note": "Try build your aerobic engine and the ability to change pace smoothly, with Moderates at a 7/10 and Hards at an 8/10. Challenge them to change speed right on the call, keeping steps quick and light and arms relaxed at about 90 degrees."
+    },
+    {
+      "date": "2026-12-13",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Bootstrapper",
+        "Elbow to Instep Alt.",
+        "Bodyweight Curtsy Lunge",
+        "Explosive Jacks"
+      ],
+      "cardio": [
+        {
+          "time": "1:30",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 3 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Goblet 1.5 Stance Squat",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Alternating Side Plank",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband High Angle Press Alternating",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Plank Thrust",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB 1.5 Stance Anterior Good Morning",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Oblique Crunch",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Bent Over Row1 arm",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Rev. Lunge with Rotation",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.14",
+      "cardio_note": "Aerobic to Anaerobic focus. Longer moderate right into a short Max. Coach to save energy to max out at the end of each pace."
+    },
+    {
+      "date": "2026-12-14",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Around the World Lunge",
+        "Downward Dog w/ foot pedal",
+        "Bodyweight Good Morning",
+        "Ali Shuffle"
+      ],
+      "cardio": [
+        {
+          "time": ".1mile",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ".1mile",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ".1mile",
+          "intensity": "Easy 8/10",
+          "mz": "Blue"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Box Squat to Overhead Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB RDL To Power Clean",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Russian Twist",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX I-Y-T",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Forward Lunge w/ Overhead Hold",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Low Plank Squeeze on Ball",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.15",
+      "cardio_note": "Distance challenge. How many rounds can you get in the 9 minute cycle. Should be a slow build over the.3 mile distance."
+    },
+    {
+      "date": "2026-12-15",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Bodyweight Cossack Squat",
+        "Inchworm",
+        "Overhead Squat",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": "1:30",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 5 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Racked Pivot Lunge",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Push UP w/ Narrow to Wide Feet",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Thruster 1arm Alt.",
+          "reps": "6 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Frog Jumps",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Deadlift to High Pull",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Row to Bicep Curl",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.16",
+      "cardio_note": "Buy in with the moderate and then 5 rounds of short MAX sprints with plenty of rest so everything you got. Plenty of time to work in for first round and moderate allows members rotating to work back up in HR before the first max."
+    },
+    {
+      "date": "2026-12-16",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Bootstrapper",
+        "Elbow to Instep Alt.",
+        "Bodyweight Curtsy Lunge",
+        "Explosive Jacks"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":30",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 4 rounds"
+        },
+        {
+          "time": ":30",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB SLRDL to Curtsy",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Row in Gorilla Alt.",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Push Up to Downward Dog",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Sumo Deadlift 2arm",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball SL Crunch Standing",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Get Up",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.17",
+      "cardio_note": "All about how you recover! Aerobic focus due to minimal recovery with short easy paces. Coach to adjust pace knowing 4 rounds to come. Use the first one to feel out proper speeds."
+    },
+    {
+      "date": "2026-12-17",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Deep Side Lunge",
+        "Deep Prying Squat",
+        "Elbow to Instep w/Reach",
+        "For. Arm Circles"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "rounds": "× 3 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB RDL To Power Clean",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Plank Row",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "AB Tuck on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball 3 Squat Press to 3 Chest Slam",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Over shoulder Toss to Burpee",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Curtsy Lunge 1arm",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.18",
+      "cardio_note": "EMOM for cardio! Moderate sets the pace and then cap it off with the hard paces!"
+    },
+    {
+      "date": "2026-12-18",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Alt. Toe touches",
+        "Alt. Stepovers Reverse",
+        "Forward Arm Circles",
+        "Bootstrapper"
+      ],
+      "cardio": [
+        {
+          "time": "1:45",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":45",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 2 rounds"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":30",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Step Up",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Push Press",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Upright Row",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Sumo Squat to Squat Jump",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Step Back 1 arm Swing",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Ab Tuck",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.19",
+      "cardio_note": "The longest steady efforts of the month build your aerobic (oxygen-powered) engine, so settle into the 1:45 Moderates at a 7/10 and save a little for the Hard. Cue them to match round one in round two, relaxing the shoulders, landing softly under the hips and counting breaths to stay settled."
+    },
+    {
+      "date": "2026-12-19",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Overhead Squat",
+        "Reverse Lunge",
+        "World’s Greatest Stretch",
+        "Bodyweight Surfer",
+        "12/19/2026 - Complete the following stations for 9 mins each, coaching"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":45",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 3 rounds"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Red"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB SL Hip Thrust",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Hammer Curl",
+          "reps": "15 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Row in Lunge",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Single Arm Lateral Raise",
+          "reps": "15 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB T-Rex Swing",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Standing Ab Rollout",
+          "reps": "15 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Atomic Push Up",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Triceps Kick Back",
+          "reps": "15 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.20",
+      "cardio_note": "Three rounds of build ups with solid recovery so challenge the Hards. Big Max to cap things off before rotating!"
+    },
+    {
+      "date": "2026-12-20",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Deep Side Lunge",
+        "Deep Prying Squat Hold",
+        "Elbow to Instep w/Reach",
+        "For. Arm Circles"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "rounds": "× 3 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Clean and Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Box Jump",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Sit Up on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Cossack Squat Low Load",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Push Up to T Stand",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Get Up",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.21",
+      "cardio_note": "EMOM-match day: the effort changes every minute – Easy (6/10), Moderate (7/10), Hard (8/10) – building your aerobic engine. This time have them add a little speed to the Hard each round while keeping the Easy truly easy."
+    },
+    {
+      "date": "2026-12-21",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Alt. Toe touches",
+        "Alt. Stepovers Reverse",
+        "Forward Arm Circles",
+        "Bootstrapper"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": ":30",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": "1:30",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 2 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Sumo Deadlift 2arm",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB incline Chest Press",
+          "reps": "8 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Bodyweight Sprinter Abs",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Curtsy Lunge 1arm",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Seated Lat Pull",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Plank with Pass Thru",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.22",
+      "cardio_note": "Sprints come in pairs: go all out at a 9/10, take a short break and go again, training your phosphocreatine (instant- fuel) system to repeat big efforts. Longer recovery and then go again! Have them aim to make the second sprint of each pair match the first."
+    },
+    {
+      "date": "2026-12-22",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Overhead Squat",
+        "Reverse Lunge",
+        "World’s Greatest Stretch",
+        "Bodyweight Surfer"
+      ],
+      "cardio": [
+        {
+          "time": ":45",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 4 rounds"
+        },
+        {
+          "time": "2:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Reverse Lunge to Swing",
+          "reps": "LADDER 6→1 · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Double Pulldown",
+          "reps": "LADDER 6→1",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Rear Delt Raise",
+          "reps": "LADDER 6→1",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Lateral Shift w/ Hand Switch",
+          "reps": "LADDER 6→1 · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Inverted Row",
+          "reps": "LADDER 6→1",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Med Ball Clean to Press",
+          "reps": "LADDER 6→1",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.23",
+      "cardio_note": "Four all-out sprints with shorter breaks, so use each Easy to get your breathing back under control before the next Max. This trains your phosphocreatine (instant-fuel) system to bounce back quickly – challenge them to make the last Max match the first."
+    },
+    {
+      "date": "2026-12-23",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Deep Side Lunge",
+        "Deep Prying Squat Hold",
+        "Elbow to Instep w/Reach",
+        "For. Arm Circles"
+      ],
+      "cardio": [
+        {
+          "time": "1:15",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":45",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 2 rounds"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Snatch w/ Foot on Bench",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Straight Leg Kickback",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Cross Crunch On bench",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Push Press",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Skater hops w/ Pause",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Med Ball slam",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.24",
+      "cardio_note": "Each round ends with a:30 Max (9/10), working your anaerobic glycolysis system to finish strong when you're tired. Save a little for it and challenge them to make every Max their fastest speed of the round."
+    },
+    {
+      "date": "2026-12-24",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Alt. Toe touches",
+        "Alt. Stepovers Reverse",
+        "Alt. Tricep Stretch",
+        "Bootstrapper"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 4 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB SL RDL",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Bench Single Arm Row",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Skull Crusher on Bench",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB 2arm Gunslinger Swing",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Seated Lat Pull",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Power Slam with Hop",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.25",
+      "cardio_note": "Be ready for lots of changes in intervals. Sleigh Sprints: Hards and Maxes back to back with only:45 to recover work your glycolysis (the burn) system at 8–9/10, so go big every round and use the Easy to reset. Cue them to make the last Max as fast as the first, then cool down on the last minute."
+    },
+    {
+      "date": "2026-12-26",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Overhead Squat",
+        "Reverse Lunge",
+        "World’s Greatest Stretch",
+        "Bodyweight Surfer"
+      ],
+      "cardio": [
+        {
+          "time": "1:15",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 3 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Chest Press Single Arm",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Bird Dog Row",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Bench Bunny Hops",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Triceps Extension",
+          "reps": "8 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Side Step Swing",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Adductor Squeeze Squat",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Racked Split Squat",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Slam in Iso Split Squat",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.26",
+      "cardio_note": "Steady Moderates (7/10) with a full-minute Hard (8/10) build your aerobic engine. Cue them to hold the same pace for the whole Hard minute, standing tall and swinging the arms front to back, then settle back down smoothly."
+    },
+    {
+      "date": "2026-12-27",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Deep Side Lunge",
+        "Deep Prying Squat Hold",
+        "Elbow to Instep w/Reach",
+        "For. Arm Circles"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "rounds": "× 3 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Cossack Squat – alt.",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Spider Push Up – alt.",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Flutter Kicks on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Sumo Squat to Squat Jump",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Over shoulder Toss to Burpee",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Alligator Pull alt.",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.27",
+      "cardio_note": "EMOM For the whole room! Keep the energy high especially in the last minutes of each round and the final round of the day!"
+    },
+    {
+      "date": "2026-12-28",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Alt. Toe touches",
+        "Alt. Stepovers Reverse",
+        "Alt. Tricep Stretch",
+        "Bootstrapper"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "Moderate 7/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 4 rounds"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Explosive Side Step Up",
+          "reps": "8 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Row to External Rotation",
+          "reps": "8 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Hollow Rock on Bench",
+          "reps": "8 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB 2 Hand Squat Clean",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB RDL",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Push Up + Fly Combo",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.28",
+      "cardio_note": "Moderate to Sprint repeats! Set a solid moderate pace and then big exclamation point for each cycle. Buy out with a minute hard and then rotate"
+    },
+    {
+      "date": "2026-12-29",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Overhead Squat",
+        "Reverse Lunge",
+        "World’s Greatest Stretch",
+        "Bodyweight Surfer",
+        "12/29/2026 - Complete the following stations for 9 mins each, coaching all"
+      ],
+      "cardio": [
+        {
+          "time": "1:30",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":30",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
+          "time": ":45",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Single Leg Hip Thrust",
+          "reps": "LADDER 10→5",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Plank Row",
+          "reps": "LADDER 10→5",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Tate Press",
+          "reps": "LADDER 10→5",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB 2 Hand Squat Clean",
+          "reps": "LADDER 10→5",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Rotational Press",
+          "reps": "LADDER 10→5",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Power Slam w/ Hop",
+          "reps": "LADDER 10→5",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.29",
+      "cardio_note": "Flip Flop cardio – Moderates decrease as Hards increase. Finishing off with Maxes! Hitting all components of energy systems and speed!"
+    },
+    {
+      "date": "2026-12-30",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Deep Side Lunge",
+        "Deep Prying Squat Hold",
+        "Elbow to Instep w/Reach",
+        "For. Arm Circles"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 2 rounds"
+        },
+        {
+          "time": "1:00",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Chest Fly on Bench",
+          "reps": "8 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Squat to Press",
+          "reps": "8 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB 2arm Long Stance RDL",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX High Row",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Triceps Press",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Slam to Burpee",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.30",
+      "cardio_note": "Hard minute then steady minute, four times, works your anaerobic glycolysis system, the fuel for hard efforts where the burn shows up. Hards are an 8/10 and the Moderate is not a break, so challenge them to keep the Hard pace the same in round 4 as in round 1."
+    },
+    {
+      "date": "2026-12-31",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Alt. Toe touches",
+        "Alt. Stepovers Reverse",
+        "Alt. Tricep Stretch",
+        "Bootstrapper"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "Moderate 7/10",
+          "mz": "Green"
+        },
+        {
+          "time": ":30",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
+          "time": ":30",
+          "intensity": "Easy 6/10",
+          "mz": "Blue"
+        },
+        {
+          "rounds": "× 6 rounds"
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Chest Pressx2 + DB Pullover",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Alt SL Bench Hops",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "AB Tuck on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Deadlift High Pull",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "BW Popcorn Squat",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Figure 8",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.31",
+      "cardio_note": "Countdown to Midnight: six quick rounds of Moderate, Max, Easy work your glycolysis (the burn) system. Cue them to make the sixth Max match the first, then reset on the:30 Easy. Adjust and pace themselves knowing there are 6 cycles."
     }
   ]
 }

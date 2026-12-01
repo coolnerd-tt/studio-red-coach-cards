@@ -57,6 +57,10 @@
    "Step behind and across, not straight back",
    "Chest tall, front knee over the toes"
   ],
+  "alt bw lateral lunge to curtsy lunge": [
+   "Step wide, then step behind and across",
+   "Hips stay square through both halves"
+  ],
   "alt bw reverse lunge": [
    "Step straight back, back knee toward the floor",
    "Drive through the whole front foot to stand"
@@ -64,6 +68,10 @@
   "alt hanging knee raise": [
    "Knees to chest, no swinging",
    "Lower slow — control the way down"
+  ],
+  "alt hanging oblique raise": [
+   "Knees come up and across to one side",
+   "No swinging — the shoulders stay packed"
   ],
   "alternating db chest press": [
    "One hand lowers while the other holds",
@@ -97,6 +105,10 @@
    "Slam hard, then straight into the jump",
    "Stick the landing before you reset"
   ],
+  "ball slams from kickstand": [
+   "Slam hard from the kickstand stance",
+   "Three quick reps, then reset and switch"
+  ],
   "band assisted push up (encourage plyo if they can)": [
    "Band across the waist takes the weight",
    "Push hard enough to leave the floor"
@@ -128,6 +140,10 @@
   "band good morning": [
    "Hips go back, chest points to the floor",
    "Lats and core stay engaged"
+  ],
+  "band horizontal bicep curl": [
+   "Elbows pinned to the ribs",
+   "Wrists straight, no swinging"
   ],
   "band horizontal bicep curl + bench/box dip": [
    "20 curls straight into 10 dips",
@@ -233,6 +249,10 @@
    "Flat back, chest proud",
    "Pull the elbows past the ribs"
   ],
+  "barbell box squat": [
+   "Sit back to the box, pause, then drive up",
+   "Chest tall — don't rock forward off the box"
+  ],
   "barbell deficit calf raise": [
    "Heels drop off the plate for full range",
    "Pause tall on the toes"
@@ -281,6 +301,10 @@
    "Shoulder blades pinched and down",
    "Drive the feet into the floor"
   ],
+  "bench/box dip": [
+   "Elbows travel straight back",
+   "Shoulders down, away from the ears"
+  ],
   "bent over plate raise": [
    "Go lighter than you think",
    "Raise to shoulder height, no higher"
@@ -293,13 +317,29 @@
    "Drag the toe out, then lift at the end",
    "Move slow, core stays braced"
   ],
+  "bird dog leg extensions": [
+   "Drag the toe out long, then back",
+   "Hips stay square to the floor"
+  ],
   "bird dog legs only": [
    "Small lift at the end of each extension",
    "Squeeze the glute, don't arch the back"
   ],
+  "bird dog single leg": [
+   "Only the leg moves — the torso stays stiff",
+   "Lift from the glute, not the low back"
+  ],
   "body row": [
    "Pull the chest to the bar",
    "Squeeze the glutes to stay in one line"
+  ],
+  "bodyweight paused squat": [
+   "Pause at the bottom, then stand up fast",
+   "Reset after every five reps"
+  ],
+  "bodyweight poliquin step down": [
+   "Slow step down, tap, come straight back up",
+   "Knee tracks over the toes"
   ],
   "bodyweight sl rdl w/ reach": [
    "Reach long as the hips go back",
@@ -328,6 +368,10 @@
   "box pistol squat +body row": [
    "Control the way down to the box",
    "Switch when your partner finishes"
+  ],
+  "box power step ups": [
+   "Drive through the whole top foot",
+   "Explode up, step down under control"
   ],
   "bridge walk outs": [
    "Hips stay high the whole time",
@@ -404,6 +448,10 @@
   "crunch with feet on box": [
    "Low back stays down — this isn't a sit-up",
    "Exhale at the top of every crunch"
+  ],
+  "db 3pt row": [
+   "Hand on the bench, feet wider than the hips",
+   "Pull to the ribs with some torso rotation"
   ],
   "db 45 degree forward lunge alt": [
    "Step out on the diagonal with control",
@@ -517,6 +565,10 @@
    "Punch the DB to the ceiling",
    "Brace hard — don't let the hips twist"
   ],
+  "db seated shoulder press alt": [
+   "Back against the pad, DBs touch the shoulders",
+   "Lower one DB at a time"
+  ],
   "db single arm bicep curl": [
    "Body stays still, only the arm moves",
    "Elbow pinned at your side"
@@ -549,6 +601,10 @@
    "Drop straight down — like an elevator, not an escalator",
    "Front knee tracks over the toes"
   ],
+  "db thruster": [
+   "Drive out of the squat straight into the press",
+   "Full lockout overhead"
+  ],
   "db thruster x10 + mb crazy ivan": [
    "Drive out of the squat straight into the press",
    "Swap after 10 — keep the pace honest"
@@ -565,6 +621,10 @@
    "Press straight up over the shoulder",
    "Opposite leg lowers slow and controlled"
   ],
+  "decline reverse crunch": [
+   "Hips curl up off the bench",
+   "Low back stays pressed down"
+  ],
   "deficit bulgarian split squat": [
    "Front foot on the plate for extra range",
    "Drop straight down, back knee toward the floor"
@@ -576,6 +636,14 @@
   "deficit db/kb reverse lunge": [
    "Step back off the plate with control",
    "Torso tall, back knee toward the floor"
+  ],
+  "diagonal band pull apart": [
+   "One hand high, one hand low",
+   "Squeeze the shoulder blades together"
+  ],
+  "diamond push ups": [
+   "Hands together under the chest",
+   "Elbows graze the ribs"
   ],
   "double trouble: kb clean, kb squat, kb rdl, hop x 3e from bss": [
    "Pick a pace you can hold for the whole complex",
@@ -773,6 +841,10 @@
    "Pull the bell up into the chest",
    "Squeeze the shoulder blades at the top"
   ],
+  "kb ½ kneeling halo": [
+   "Bell circles close around the head",
+   "Ribs and hips stay still"
+  ],
   "kb/db curtis p complex front rack squat > lunge r > l left > push": [
    "Pick a pace you can repeat",
    "Reset the front rack between pieces"
@@ -829,6 +901,10 @@
    "Chest tall through both directions",
    "Switch sides when it burns, plus three"
   ],
+  "lateral lunge w/ med ball rotation": [
+   "Step and sit to one side",
+   "Rotate the ball over the bent knee"
+  ],
   "lateral step together lunge": [
    "Push the hips back as you step out",
    "Stay tall through the transition"
@@ -853,6 +929,10 @@
    "Wide stance, stay hinged over",
    "Three quick slams, then reset"
   ],
+  "mb hinged over chest slam": [
+   "Stay hinged, flat back, knees bent",
+   "Push the ball into the floor hard"
+  ],
   "mb russian twist": [
    "Rotate through the ribs, not just the arms",
    "Elevate the feet if you want more"
@@ -868,6 +948,10 @@
   "med ball slam": [
    "Full reach overhead before the slam",
    "Two breaths between reps, reset each one"
+  ],
+  "neutral grip chin up": [
+   "Fast pull to the top, slow lower",
+   "Palms facing each other"
   ],
   "neutral grip pull up (band assisted as needed)": [
    "Drive the elbows down to the ribs",
@@ -901,9 +985,17 @@
    "Pull explosively into the lower ribs",
    "Bar resets on the catches every rep"
   ],
+  "plank hold": [
+   "Body in one straight line",
+   "Squeeze glutes and quads"
+  ],
   "plank kb pull thru": [
    "Hips stay square — resist the twist",
    "Reach through and drag it clean across"
+  ],
+  "plank w hip rotations": [
+   "Drop the hips to each side",
+   "Upper back stays engaged"
   ],
   "plate bent over rear delt raise": [
    "Go lighter than you think you need",
@@ -948,6 +1040,10 @@
   "rack aslr hs stretch": [
    "Press the heel into the upright",
    "Other leg stays flat on the floor"
+  ],
+  "rack sa pec stretch": [
+   "Elbow slightly above the shoulder",
+   "Press the chest forward slowly"
   ],
   "rdl wall drill": [
    "Touch the glutes to the upright",
@@ -1143,6 +1239,10 @@
    "Step behind and across with the hips staying square to the front",
    "Shallow and square beats deep and twisted"
   ],
+  "alt bw lateral lunge to curtsy lunge": [
+   "The curtsy is where the pelvis wants to twist — keep the hips facing front on both reps",
+   "Shallow and square beats deep and twisted; add depth only once the hips hold"
+  ],
   "alt bw reverse lunge": [
    "Front shin near-vertical and the torso tall; a forward lean shifts the work out of the glute",
    "Progress to a deficit or hold load once they can land the back knee softly every rep"
@@ -1150,6 +1250,10 @@
   "alt hanging knee raise": [
    "Shoulders stay packed on the bar and the swing stays out of it",
    "End the set when the swing starts, not when the reps run out"
+  ],
+  "alt hanging oblique raise": [
+   "Drive the knees toward the armpit, not just sideways; a flat side bend misses the obliques",
+   "End the set when the swing starts rather than grinding out extra reps"
   ],
   "alternating db chest press": [
    "The holding arm stays locked out — letting it drift down halves the core demand",
@@ -1183,6 +1287,10 @@
    "Slam, then reset the feet before the jump — rushing the transition wrecks the landing",
    "Stuck landings are the standard; distance is secondary"
   ],
+  "ball slams from kickstand": [
+   "Back toe is a kickstand only — if it's carrying weight the hips won't produce any power",
+   "Reset between clusters; continuous slams drop output fast"
+  ],
   "band assisted push up (encourage plyo if they can)": [
    "The band across the waist takes weight off, so the body can still move as one line",
    "Push hard enough to leave the floor once the standard push-up is clean"
@@ -1214,6 +1322,10 @@
   "band good morning": [
    "Hips back, chest down, lats engaged — knees stay soft but roughly fixed",
    "Band tension peaks at the top; squeeze there before adding more"
+  ],
+  "band horizontal bicep curl": [
+   "Shoulders should stay completely still — elbows drifting forward hands it to the front delt",
+   "Step wider on the band for tension rather than leaning back into the rep"
   ],
   "band horizontal bicep curl + bench/box dip": [
    "Elbows pinned on the curl, shoulders down on the dip",
@@ -1319,6 +1431,10 @@
    "Hold the hinge angle for the whole set; standing up as you pull is the first sign of too much weight",
    "Pause the bar on the ribs for a count before loading heavier"
   ],
+  "barbell box squat": [
+   "A real pause on the box kills the stretch reflex; bouncing off it removes the whole point",
+   "Lower the box only once they can stand from it without rocking"
+  ],
   "barbell deficit calf raise": [
    "Heels drop fully below the plate and pause at the top — bouncing skips the range",
    "Slow the lower to three seconds before adding bar weight"
@@ -1367,6 +1483,10 @@
    "Shoulder blades set and feet driving into the floor; the bar path is a slight arc, not straight down",
    "Pause on the chest before adding load — a bounced rep is not the same rep"
   ],
+  "bench/box dip": [
+   "Shrugged shoulders at the bottom means the range is too deep for today",
+   "Walk the feet out to progress; bend the knees in to scale back"
+  ],
   "bent over plate raise": [
    "Hold the hinge and raise to shoulder height with straight arms",
    "Light plate; the moment the torso starts rising with the arms, the set is done"
@@ -1379,13 +1499,29 @@
    "A glass of water on the low back shouldn't spill — the hips rotating is the fault, not the reach",
    "Progress by slowing the transition, not by reaching higher"
   ],
+  "bird dog leg extensions": [
+   "The lift is small and comes from the glute — any arch in the low back is borrowed range",
+   "Add the lift at the end only once the hips stop rotating"
+  ],
   "bird dog legs only": [
    "Drag the toe out long and lift only a little; the hips should stay square",
    "Add the small lift at the end once the hips stop rotating"
   ],
+  "bird dog single leg": [
+   "A glass of water on the low back shouldn't spill; the hips rotating is the fault",
+   "Slow the leg down rather than raising it higher"
+  ],
   "body row": [
    "Body is one line from heel to head; the hips dropping first is the end of the working set",
    "Walk the feet out or elevate them to progress, not a heavier pull"
+  ],
+  "bodyweight paused squat": [
+   "The pause is where form breaks — watch for heels lifting and knees falling in",
+   "Lengthen the pause before adding depth; elevate the heels if the ankles limit it"
+  ],
+  "bodyweight poliquin step down": [
+   "This is quad activation — the slower the lower, the more the VMO has to work",
+   "Raise the plate height only once the descent is controlled all the way down"
   ],
   "bodyweight sl rdl w/ reach": [
    "Back leg and chest finish in one line and the hips stay square to the floor",
@@ -1414,6 +1550,10 @@
   "box pistol squat +body row": [
    "Sit to the box on one leg, stand on the same leg, then hold the plank line on the row",
    "Raise the box or the bar to keep both halves clean"
+  ],
+  "box power step ups": [
+   "Pushing off the bottom foot is the common cheat; the top leg should do all of it",
+   "Box height is not the progression — speed off the top leg is"
   ],
   "bridge walk outs": [
    "Hips stay high as the feet walk out; the moment they drop, walk back in",
@@ -1490,6 +1630,10 @@
   "crunch with feet on box": [
    "Ribs toward the hips with the low back staying down; the neck stays neutral",
    "Slow the lower before adding reps"
+  ],
+  "db 3pt row": [
+   "Rotation through the torso is allowed here, but the hips should stay level",
+   "Pause at the ribs before adding DB weight"
   ],
   "db 45 degree forward lunge alt": [
    "Step out on the diagonal, not straight ahead, and keep the back toe pointing forward",
@@ -1603,6 +1747,10 @@
    "The free side will try to lift off the bench — keep both shoulder blades pinned",
    "The anti-rotation demand is the point; add load only while both hips stay down"
   ],
+  "db seated shoulder press alt": [
+   "The back staying on the pad takes the cheat away — arching off it means too heavy",
+   "Pause the held arm at lockout before adding weight"
+  ],
   "db single arm bicep curl": [
    "Shoulders stay square; leaning away from the working arm is the giveaway",
    "Pause at the top before adding weight"
@@ -1635,6 +1783,10 @@
    "Front shin over the toes, back knee straight down, torso tall throughout",
    "Front-foot-elevated for range before heavier DBs"
   ],
+  "db thruster": [
+   "Squat and press are one movement; pausing at the top wastes the leg drive",
+   "Pick a weight that keeps the whole set unbroken — the press is the limiter"
+  ],
   "db thruster x10 + mb crazy ivan": [
    "Drive straight out of the squat into the press; a pause at the top wastes the chain",
    "Pick a DB weight that lets all ten thrusters stay unbroken"
@@ -1651,6 +1803,10 @@
    "Press while the low back stays flat; the ribs flaring is the tell",
    "Shorten the leg lever before dropping the load"
   ],
+  "decline reverse crunch": [
+   "The hips lifting is the rep — swinging the legs is the hip flexors taking over",
+   "Reduce the decline before reducing the reps"
+  ],
   "deficit bulgarian split squat": [
    "Chest stays tall on the way down; folding forward shifts the load off the front leg",
    "Add the deficit before you add the dumbbells"
@@ -1662,6 +1818,14 @@
   "deficit db/kb reverse lunge": [
    "The deficit lengthens the range, so the torso wants to fold — keep it tall",
    "Add the deficit before the weight"
+  ],
+  "diagonal band pull apart": [
+   "Arms stay straight — bending the elbows shortens the range and loses the rear delt",
+   "Even reps both diagonals; shorten your grip for tension rather than shrugging"
+  ],
+  "diamond push ups": [
+   "Flared elbows turn this back into a normal push-up and load the shoulder instead",
+   "Elevate the hands on a bench to scale before dropping to the knees"
   ],
   "double trouble: kb clean, kb squat, kb rdl, hop x 3e from bss": [
    "Each movement finishes before the next starts; rushing the clean ruins the squat",
@@ -1859,6 +2023,10 @@
    "Lead with the elbows and stop at shoulder height; higher pinches the shoulder",
    "Stop at chest height if there's any pinching — range is the variable, not load"
   ],
+  "kb ½ kneeling halo": [
+   "Half-kneeling removes the hips as a cheat — any sway means the bell is too heavy",
+   "Slow circles both directions evenly; speed hides a lazy brace"
+  ],
   "kb/db curtis p complex front rack squat > lunge r > l left > push": [
    "Hold the front rack through the whole complex; dropping it resets the sequence",
    "Load for the push press — it's the weakest link in the chain"
@@ -1915,6 +2083,10 @@
    "Hips square through both halves — the curtsy is where the pelvis wants to twist",
    "Control before depth; this one combines two long knee paths"
   ],
+  "lateral lunge w/ med ball rotation": [
+   "Push the hips back as you step wide and keep the trailing leg straight",
+   "Use the ball's momentum out of the bottom, but control the rotation at the end"
+  ],
   "lateral step together lunge": [
    "Step out, sit the hips back, then step together — three distinct beats",
    "Slow the transitions before adding load"
@@ -1939,6 +2111,10 @@
    "Wide stance, stay hinged, three quick slams and then reset",
    "Reset between clusters; continuous slams lose power fast"
   ],
+  "mb hinged over chest slam": [
+   "Slam with the chest, not the arms; standing up as you slam loses the position",
+   "Control the ball on the way down — that's half the rep"
+  ],
   "mb russian twist": [
    "Turn through the ribs with the chest; shuffling the ball side to side with the arms is the easy version",
    "Elevate the feet for more demand, and keep the range large rather than fast"
@@ -1954,6 +2130,10 @@
   "med ball slam": [
    "Full reach overhead, then slam through the ball to the floor",
    "Reset each rep — power, not pace, is what's being trained"
+  ],
+  "neutral grip chin up": [
+   "Shoulder blades set before the arms pull, and the chin clears the bar every rep",
+   "Use only as much band as it takes to keep the slow lower honest"
   ],
   "neutral grip pull up (band assisted as needed)": [
    "Drive the elbows down to the ribs; the neutral grip is the friendliest on the shoulder",
@@ -1987,9 +2167,17 @@
    "Bar resets on the catches every rep so each pull starts dead",
    "Explosive pull; when the bar slows noticeably, the set is over"
   ],
+  "plank hold": [
+   "Hips sagging or piking is the end of the hold, whatever the clock says",
+   "Thirty hard seconds beats a soft minute; shorten it when the tension drops"
+  ],
   "plank kb pull thru": [
    "Hips stay level as the bell passes; feet wide gives a stable base",
    "Heavier bell or narrower feet to progress, one at a time"
+  ],
+  "plank w hip rotations": [
+   "The obliques create the movement — if the shoulders roll, the core has let go",
+   "Slow the rotation rather than adding reps"
   ],
   "plate bent over rear delt raise": [
    "Hold the hinge, lead with the pinkies, and stop at shoulder height",
@@ -2034,6 +2222,10 @@
   "rack aslr hs stretch": [
    "Keep the down leg pressed flat and the pelvis level as the other leg raises",
    "Lower the strap or rack height to meet today's range"
+  ],
+  "rack sa pec stretch": [
+   "Press the chest forward rather than the arm back — the shoulder joint pays for the latter",
+   "Hold longer rather than pushing harder"
   ],
   "rdl wall drill": [
    "The hips reach back to tap the wall; the knees stay soft and roughly fixed",
