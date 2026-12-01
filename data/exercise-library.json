@@ -19020,7 +19020,1863 @@
    ],
    "video": "https://www.dropbox.com/s/ocet9onnr28eaiz/Bodyweight%20V-ups.mp4?dl=0",
    "video_is_search_fallback": false
+  },
+  {
+   "name": "Alt SL Bench Hops",
+   "movement": "Start on one foot with both hands on the middle of the bench. Hop over the back of the bench to switch which leg is down, and repeat.",
+   "cues": [
+    "\"Hands carry the weight, feet stay light\"",
+    "\"Land soft on the opposite foot\"",
+    "\"Hips stay over the bench\"",
+    "\"Find a rhythm and hold it\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Calves"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Step the feet over instead of hopping."
+    },
+    {
+     "type": "Harder",
+     "text": "Speed up and cut the ground contact."
+    },
+    {
+     "type": "Wrist Issues",
+     "text": "Use push-up handles or the bench edge."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/uukkwkdzzz5qf68/Bodyweight%20Single%20Leg%20Bench%20Hops%20Alternating%20Hand%20Supported%20.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Atomic Push Up",
+   "movement": "Start in a high plank with the feet in the suspension stirrups. Complete a push up, then at the top tuck the knees toward the chest and extend back out. Repeat the combo.",
+   "cues": [
+    "\"Push up first, then tuck — don't blend them\"",
+    "\"Hips stay level through the tuck\"",
+    "\"Body is one line at the top\"",
+    "\"Control the legs back out\""
+   ],
+   "muscles_primary": [
+    "Chest",
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Hip Flexors"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Drop the push up and tuck only."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause with the knees tucked."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Shorten the push-up range."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/pyuo5llss53ug1l/Suspension%20Atomic%20Push%20Up%20%28m%29.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball 3 Squat Press to 3 Chest Slam",
+   "movement": "Hold the med ball at the chest. Complete a squat and press the ball overhead as you stand — three of those. Then hinge at the hips and complete three chest slams.",
+   "cues": [
+    "\"Three presses, then three slams\"",
+    "\"Drive out of the squat into the press\"",
+    "\"Hinge for the slams, don't round\"",
+    "\"Count out loud so you don't lose the set\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Shoulders"
+   ],
+   "muscles_secondary": [
+    "Core",
+    "Lats"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter ball, shorter squat."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier ball and no pause between the halves."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Press to chin height only."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/108shf5uf4jpjr5/Ball%203%20Squat%20Press%203%20Chest%20Slam.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball Forward Lunge w/ Overhead Hold",
+   "movement": "Stand with the feet under the hips holding the med ball overhead. Lunge forward with one leg, stand back to the start, then lunge forward with the other. Keep alternating.",
+   "cues": [
+    "\"Ball stays locked overhead the whole set\"",
+    "\"Ribs down — don't arch to hold it up\"",
+    "\"Step out far enough to drop the back knee\"",
+    "\"Push back to the start, don't fall back\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Hold the ball at the chest instead."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom of each lunge."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Front-rack hold rather than overhead."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/92egv3qrko8mq5q/Ball%20Forward%20Lunge%20with%20Overhead%20Hold.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball Frog Jumps",
+   "movement": "Place the hands on the ball in a plank position. Jump the feet up as close to the sides of the ball as you can, then jump back out to the plank.",
+   "cues": [
+    "\"Hands stay planted on the ball\"",
+    "\"Feet land outside the hands\"",
+    "\"Hips stay low on the jump in\"",
+    "\"Land light, not with a thud\""
+   ],
+   "muscles_primary": [
+    "Core",
+    "Hip Flexors"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Quads"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Step the feet in one at a time."
+    },
+    {
+     "type": "Harder",
+     "text": "Speed up and jump the feet further forward."
+    },
+    {
+     "type": "Wrist Issues",
+     "text": "Hands on the floor instead of the ball."
+    }
+   ],
+   "video": "https://youtu.be/1z66HSdQg5M",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball Over Shoulder Toss to Burpee",
+   "movement": "Hold the med ball at the chest, throw it behind you over one shoulder, turn around and drop to a high plank with the hands on the ball, complete a push up, then step or jump the feet back in and repeat over the other shoulder.",
+   "cues": [
+    "\"Look where you're throwing before you turn\"",
+    "\"Hands land on the ball, not beside it\"",
+    "\"Step the feet back if the jump gets sloppy\"",
+    "\"Alternate shoulders every rep\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Chest"
+   ],
+   "muscles_secondary": [
+    "Core",
+    "Quads"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Skip the push up and step in and out."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier ball and a continuous pace."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Toss lighter and hinge rather than twist to throw."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/lmwelfsw7zomdxo/Ball%20Over%20Shoulder%20Toss%20to%20Burpee.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball Over shoulder Toss to Burpee",
+   "movement": "Hold the med ball at the chest, throw it behind you over one shoulder, turn around and drop to a high plank with the hands on the ball, complete a push up, then step or jump the feet back in and repeat over the other shoulder.",
+   "cues": [
+    "\"Look where you're throwing before you turn\"",
+    "\"Hands land on the ball, not beside it\"",
+    "\"Step the feet back if the jump gets sloppy\"",
+    "\"Alternate shoulders every rep\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Chest"
+   ],
+   "muscles_secondary": [
+    "Core",
+    "Quads"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Skip the push up and step in and out."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier ball and a continuous pace."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Toss lighter and hinge rather than twist to throw."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/lmwelfsw7zomdxo/Ball%20Over%20Shoulder%20Toss%20to%20Burpee.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball Power Slam with Hop",
+   "movement": "Start with the med ball between the feet. Pick it up in a squat and hop as you raise it overhead, then slam by sending the hips back toward the wall behind you.",
+   "cues": [
+    "\"Hop and reach happen together\"",
+    "\"Send the hips back to slam, don't just bend\"",
+    "\"Pick it up with a flat back\"",
+    "\"Reset between reps\""
+   ],
+   "muscles_primary": [
+    "Glutes",
+    "Lats"
+   ],
+   "muscles_secondary": [
+    "Quads",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Drop the hop and slam from standing."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier ball, continuous."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Lighter ball and a shorter hinge."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/pv02s4prmrnuw03/Ball%20Power%20Slam%20with%20Hop.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball Rev. Lunge with Rotation",
+   "movement": "Hold the ball at the chest. Step back with one leg and rotate the shoulders toward the front leg, then back to centre, and stand. Repeat on the other side, rotating away from the leg that steps back.",
+   "cues": [
+    "\"Rotate over the front leg\"",
+    "\"Ball stays at the chest\"",
+    "\"Back knee down before you turn\"",
+    "\"Turn through the ribs, hips stay square\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Obliques",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "No ball — hands at the chest."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier ball, pause at the end of the turn."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Shorten the step and skip the knee touch."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/tv73ysqtz55tsno/Ball%20Reverse%20Lunge%20with%20Rotation.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball SL Slam",
+   "movement": "Standing on one foot with the other off the ground, take the ball overhead and slam it down, hinging at the hips to pick it up while keeping the free foot off the floor throughout.",
+   "cues": [
+    "\"Free foot never touches down\"",
+    "\"Reach tall, then slam with everything\"",
+    "\"Hinge to pick it up, flat back\"",
+    "\"Reset your balance between reps\""
+   ],
+   "muscles_primary": [
+    "Core",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Lats",
+    "Shoulders"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Tap the free foot down to reset."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier ball, continuous pace."
+    },
+    {
+     "type": "Balance Issues",
+     "text": "Stand near a rack upright."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/uwzayvxd9946gim/Single%20Leg%20Ball%20Slam.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Ball Slam in Iso Split Squat",
+   "movement": "Hold an isometric split squat stance with the ball at the chest. Complete a rainbow slam to either side of the front leg, alternating sides, staying down in the split the whole time.",
+   "cues": [
+    "\"Hold the split squat — don't stand between slams\"",
+    "\"Big arc over the head\"",
+    "\"Slam outside the front foot\"",
+    "\"Switch sides each rep\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Obliques",
+    "Shoulders"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Shallower split and a lighter ball."
+    },
+    {
+     "type": "Harder",
+     "text": "Deeper split, heavier ball."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Reduce the split depth."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/zpxmd24ussmxa2h/Ball%20Rainbow%20Slam%20in%20Iso%20Split%20Squat.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Bench Bunny Hops",
+   "movement": "Begin with the hands on the far end of the bench and the feet together beside it. Hop the inside foot onto the bench top, then the other, then hop the first foot down the other side and repeat.",
+   "cues": [
+    "\"Hands carry the weight\"",
+    "\"Quick, light feet on the bench top\"",
+    "\"Hips stay over the bench\"",
+    "\"Same rhythm each direction\""
+   ],
+   "muscles_primary": [
+    "Calves",
+    "Quads"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Step up and over instead of hopping."
+    },
+    {
+     "type": "Harder",
+     "text": "Speed up the turnaround."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Step rather than hop."
+    }
+   ],
+   "video": "https://youtu.be/zgO54BdJWXE",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Bodyweight Sprinter Abs",
+   "movement": "Sit on the bench with the upper body at about 45 degrees. Drive one knee toward the chest while pumping the opposite arm, then alternate sides like a sprinter. Don't let the feet rest down.",
+   "cues": [
+    "\"Opposite arm to opposite knee\"",
+    "\"Chest stays at 45, don't sit up\"",
+    "\"Feet never touch the floor\"",
+    "\"Pump the arms like you mean it\""
+   ],
+   "muscles_primary": [
+    "Core",
+    "Hip Flexors"
+   ],
+   "muscles_secondary": [
+    "Obliques",
+    "Shoulders"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Tap the feet down between reps."
+    },
+    {
+     "type": "Harder",
+     "text": "Lean further back and speed up."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Sit more upright."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/popn1t4qt8m44e9/Bodyweight%20Sprinter%20Abs.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Cross Crunch On bench",
+   "movement": "Lie flat with the hands behind the head. Crunch and reach the right elbow toward the left knee keeping the feet down, return, then the left elbow toward the right knee.",
+   "cues": [
+    "\"Elbow to the opposite knee\"",
+    "\"Don't pull on the neck\"",
+    "\"Feet stay planted\"",
+    "\"Twist through the ribs\""
+   ],
+   "muscles_primary": [
+    "Obliques",
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Hip Flexors"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Hands across the chest."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the top of each crunch."
+    },
+    {
+     "type": "Neck Issues",
+     "text": "Support the head with one hand."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/spm4n9saao1fo95/Cross%20Crunch.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Crunches on Bench",
+   "movement": "Lie back on the bench with the feet planted and the hands at the chest or temples. Curl the ribs toward the hips, pause, and lower under control.",
+   "cues": [
+    "\"Ribs toward the hips\"",
+    "\"Chin off the chest, neck neutral\"",
+    "\"Pause at the top\"",
+    "\"Lower slow\""
+   ],
+   "muscles_primary": [
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Hip Flexors"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Hands across the chest and a shorter range."
+    },
+    {
+     "type": "Harder",
+     "text": "Hold a plate at the chest."
+    },
+    {
+     "type": "Neck Issues",
+     "text": "Support the head with one hand."
+    }
+   ],
+   "video": "https://www.dropbox.com/scl/fi/9ra10m6c9wxz4ai1i5y9k/Crunch.mp4?rlkey=k6kyqjihez2ntqdp1bxwnxfeq&dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Bench Single Arm Row",
+   "movement": "Start with one knee and hand on the bench, back flat and the other foot on the floor. With a neutral grip, pull the DB from directly beneath the shoulder to the hip.",
+   "cues": [
+    "\"Flat back — chest points at the floor\"",
+    "\"Pull to the hip, not the armpit\"",
+    "\"Elbow stays close to the ribs\"",
+    "\"Don't twist the torso to finish\""
+   ],
+   "muscles_primary": [
+    "Lats",
+    "Upper Back"
+   ],
+   "muscles_secondary": [
+    "Biceps",
+    "Rear Delts"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter DB, shorter range."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the top of each row."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Brace hard on the bench hand and lighten the DB."
+    }
+   ],
+   "video": "https://youtu.be/v5-HhjzhlX0?feature=shared",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Chest Press Single Arm",
+   "movement": "Lie on the bench with one DB extended above the chest. Lower it with the elbow down to the ribs, press it away, and repeat. Switch sides.",
+   "cues": [
+    "\"Elbow down to the ribs, not flared\"",
+    "\"Both shoulder blades stay on the bench\"",
+    "\"Hips stay square\"",
+    "\"Full lockout each rep\""
+   ],
+   "muscles_primary": [
+    "Chest",
+    "Triceps"
+   ],
+   "muscles_secondary": [
+    "Front Delts",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter DB, or press both arms together."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Neutral grip, shorter range."
+    }
+   ],
+   "video": "https://www.dropbox.com/scl/fi/umcvz985gdc1d6e58491m/Chest-Press-Single-Arm.mp4?rlkey=mbgzzhl5ic31q0dskgmbke4sm&dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Clean and Press",
+   "movement": "Stand with the feet shoulder-width and the DB on the floor between them. Sit the hips back, grab the DB with one hand, drive the feet into the floor and thrust the hips to bring it to the chest, then press overhead.",
+   "cues": [
+    "\"Hips drive it up — not the arm\"",
+    "\"Catch it soft at the shoulder\"",
+    "\"Press straight up, ribs down\"",
+    "\"Set it down with a flat back\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Quads",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Clean from the hang."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier DB, continuous pace."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Start the DB on a box."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/d36pyn412n56o1x/Dumbbell%20Clean%20%26%20Press.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Dbl Snatch",
+   "movement": "Stand with the feet hip to shoulder width. Sit back and grab a DB in each hand. Explode through the legs and glutes, keeping the DBs close like you're zipping a jacket, floor to ceiling.",
+   "cues": [
+    "\"Zip the jacket — DBs stay close\"",
+    "\"Hips drive it, arms just guide\"",
+    "\"Lock out overhead together\"",
+    "\"Keep it light enough to be explosive\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Traps",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "One DB at a time."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier DBs, unbroken set."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Finish at shoulder height."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/l7dom5f3mekyw12/Dumbbell%20Double%20Arm%20Snatch.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Devils Press 1 Arm",
+   "movement": "With one DB on the floor, drop to a burpee with the hand on the DB, jump the feet in, then swing and snatch the DB overhead in one motion. Repeat, then switch hands.",
+   "cues": [
+    "\"Burpee first, then one clean swing up\"",
+    "\"DB stays close on the way overhead\"",
+    "\"Lock it out before you lower it\"",
+    "\"Swap hands at the halfway mark\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Chest"
+   ],
+   "muscles_secondary": [
+    "Glutes",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Step the feet in and out, lighter DB."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier DB, no pause between reps."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Skip the burpee and press from the hang."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/hldkt41wm8jd1wl/Dumbbell%20Devils%20Press%201%20Arm.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Goblet 1.5 Stance Squat",
+   "movement": "Hold the DB in the goblet position with the feet in a 1.5 stance — one foot slightly back — and squat. Complete the reps, then switch which foot is staggered.",
+   "cues": [
+    "\"Front foot takes most of the load\"",
+    "\"Chest tall, elbows inside the knees\"",
+    "\"Back foot is a kickstand\"",
+    "\"Even reps on both stances\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Core",
+    "Hamstrings"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Square stance, lighter DB."
+    },
+    {
+     "type": "Harder",
+     "text": "Stagger the back foot further and pause at the bottom."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Reduce the depth."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/webddgqrlp9cjsb/Kettlebell%20Goblet%201.5%20Stance%20Squat.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Goblet Dropstep Squat",
+   "movement": "Hold the DB in the goblet position. Drop-step one foot back and behind so the body turns 90 degrees with the step, squat, then stand back up with the feet together and repeat on the other side.",
+   "cues": [
+    "\"The body turns with the step\"",
+    "\"Square up before you squat\"",
+    "\"Chest tall throughout\"",
+    "\"Feet back together at the top\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Adductors",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Smaller step and a lighter DB."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom of the squat."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Shorten the drop-step."
+    }
+   ],
+   "video": "https://www.dropbox.com/scl/fi/kff6ti2lg2fcoaf2b3axr/Dumbbell-Goblet-Dropstep-Squat.mp4?rlkey=41ayicamn74wpqhs8ispljf6s&dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Racked Pivot Lunge",
+   "movement": "Hold the DBs in the front rack. Pivot on the standing foot and step the other leg back into a lunge at an angle, then return to the start and alternate sides.",
+   "cues": [
+    "\"Pivot the standing foot as you step\"",
+    "\"DBs stay racked at the shoulders\"",
+    "\"Back knee drops toward the floor\"",
+    "\"Return to square before the next rep\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Adductors",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Hold one DB at the chest."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom of each lunge."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Shorten the step and reduce depth."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/7ygf4zci6r22rlq/Dumbbell%20Racked%20Pivot%20Lunge.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Reverse Lunge to Swing",
+   "movement": "Complete a reverse lunge holding the DB in the hand of the leg that steps back. As you come up, swing the DB to chest height, switch hands and lunge on the other side. Repeat.",
+   "cues": [
+    "\"Lunge first, swing on the way up\"",
+    "\"Hips drive the swing, not the arm\"",
+    "\"Switch hands at the top\"",
+    "\"Chest height on the swing is plenty\""
+   ],
+   "muscles_primary": [
+    "Glutes",
+    "Quads"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Split the lunge and the swing into separate reps."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier DB, continuous rhythm."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Shorten the swing."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/r7tvyardpdj70l1/Dumbbell%20Reverse%20Lunge%20to%20Swing.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Row in Gorilla",
+   "movement": "Wide stance, hips back, back straight. One arm stays straight for support with the DB in the other hand. Row the DB to the ribs, lower slowly, and repeat on the opposite side.",
+   "cues": [
+    "\"Flat back — chest toward the floor\"",
+    "\"Support arm stays locked\"",
+    "\"Pull the elbow past the ribs\"",
+    "\"Lower it under control\""
+   ],
+   "muscles_primary": [
+    "Lats",
+    "Upper Back"
+   ],
+   "muscles_secondary": [
+    "Biceps",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter DB, hand braced on the bench."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the top of each row."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Brace the support hand on a bench."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/aliuwohuw90e7bi/Dumbbell%20Row%20in%20Gorilla%20Alternating.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Russian Twist",
+   "movement": "Seated on the floor with the chest high, hold the DB at the chest. Rotate and tap the weight to the floor, bring it back through centre, and tap the other side.",
+   "cues": [
+    "\"Rotate through the ribs, not just the arms\"",
+    "\"Chest stays high\"",
+    "\"Tap, don't drop the weight\"",
+    "\"Even taps each side\""
+   ],
+   "muscles_primary": [
+    "Obliques",
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Hip Flexors"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Feet down and a lighter DB."
+    },
+    {
+     "type": "Harder",
+     "text": "Elevate the feet."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Keep the feet down and reduce the range."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/pv0gsa1nqss7esv/Russian%20Twist.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Side Lunge to Press",
+   "movement": "Hold the DBs at the sides. Complete a side lunge to the right, press the DBs as you stand, then side lunge to the left and repeat.",
+   "cues": [
+    "\"Push the hips back as you step wide\"",
+    "\"Trailing leg stays straight\"",
+    "\"Press once you're standing tall\"",
+    "\"Alternate sides each rep\""
+   ],
+   "muscles_primary": [
+    "Glutes",
+    "Shoulders"
+   ],
+   "muscles_secondary": [
+    "Quads",
+    "Adductors"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Shorter step, press one arm at a time."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom of the lunge."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Reduce the lunge depth."
+    }
+   ],
+   "video": "https://www.dropbox.com/scl/fi/c9nt2kn0jg5t3j7z4vvem/Dumbbell-Side-Lunge-to-Press.mp4?rlkey=aclm38rtyqng8iijitjt2qsfc&dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Sit Up & Reach",
+   "movement": "Lie flat on the bench with a DB in each hand, arms extended above the shoulders. Sit up keeping the arms extended and take them overhead, then lie back down under control and repeat.",
+   "cues": [
+    "\"Arms stay extended the whole rep\"",
+    "\"Sit up with the abs, not a swing\"",
+    "\"Reach overhead at the top\"",
+    "\"Lower slowly, vertebra by vertebra\""
+   ],
+   "muscles_primary": [
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Hip Flexors"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "One lighter DB held at the chest."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause overhead at the top."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Reduce the range and anchor the feet."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/rw0zbp9tarl1j78/Dumbbell%20Sit%20Up%20and%20Reach.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Skull Crusher on Bench",
+   "movement": "Lie flat on the bench with the DBs held palms facing each other. Keeping the elbows in, lower the DBs to the forehead and press away.",
+   "cues": [
+    "\"Elbows point at the ceiling and stay there\"",
+    "\"Only the forearms move\"",
+    "\"Lower to the forehead, not the nose\"",
+    "\"Press back out over the chest\""
+   ],
+   "muscles_primary": [
+    "Triceps"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Chest"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter DBs and a shorter range."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom of each rep."
+    },
+    {
+     "type": "Elbow Issues",
+     "text": "Reduce the range and lighten the load."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/421is2ntyqtg7oq/Dumbbell%20Skull%20Crusher%20on%20Bench.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Skull Crusher on Incline Bench",
+   "movement": "Back on the incline bench with the DBs held palms facing each other. Keeping the elbows in, lower the DBs toward the forehead and press away.",
+   "cues": [
+    "\"Elbows point at the ceiling and stay there\"",
+    "\"Only the forearms move\"",
+    "\"Lower to the forehead, not the nose\"",
+    "\"Press back out over the chest\""
+   ],
+   "muscles_primary": [
+    "Triceps"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Chest"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter DBs and a shorter range."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom of each rep."
+    },
+    {
+     "type": "Elbow Issues",
+     "text": "Reduce the range and lighten the load."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/jlmpfdl1ytycoys/Dumbbell%20Skull%20Crusher%20on%20Bench%20Incline.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Snatch w/ Foot on Bench",
+   "movement": "Stand with the feet shoulder-width and the DB in one hand in front of the shins. Drive the feet into the floor and thrust the hips, bringing the DB overhead while simultaneously bringing the opposite foot onto the bench.",
+   "cues": [
+    "\"Snatch and step land at the same moment\"",
+    "\"DB stays close on the way up\"",
+    "\"Lock out overhead before you reset\"",
+    "\"Switch sides evenly\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Quads",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Snatch without the step up."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier DB, continuous."
+    },
+    {
+     "type": "Balance Issues",
+     "text": "Step to a lower box."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/s4quidv2o9d0u55/Dumbbell%201arm%20Snatch%20with%20Foot%20on%20Bench%20.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "DB Supinating Biceps Curl",
+   "movement": "Start with the DBs at the sides, palms facing in. Curl up while rotating the palms to face the shoulders at the top, then reverse the rotation on the way back down.",
+   "cues": [
+    "\"Rotate as you rise — palms turn through the curl\"",
+    "\"Elbows pinned to the ribs\"",
+    "\"Squeeze at the top\"",
+    "\"Reverse the twist on the way down\""
+   ],
+   "muscles_primary": [
+    "Biceps"
+   ],
+   "muscles_secondary": [
+    "Forearms"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter DBs, one arm at a time."
+    },
+    {
+     "type": "Harder",
+     "text": "Three-second lower on every rep."
+    },
+    {
+     "type": "Elbow Issues",
+     "text": "Reduce the range and the load."
+    }
+   ],
+   "video": "https://www.dropbox.com/scl/fi/80uhr98tisj2ekrew5suf/Dumbbell-Supinating-Biceps-Curl.mp4?rlkey=x7bpx2xnghikazmn1ffq9cgyj&dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Dbl. DB Clean & Press",
+   "movement": "Stand with the feet shoulder-width and a DB in each hand. Sit the hips back, take the DBs to the knee line, drive the feet into the floor and thrust the hips to bring them to the chest, then press overhead.",
+   "cues": [
+    "\"Hips drive them to the shoulders\"",
+    "\"Catch soft in the front rack\"",
+    "\"Press straight up, ribs down\"",
+    "\"Lower under control, don't drop\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Quads",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Clean from the hang, or press one arm at a time."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier DBs, unbroken."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Start from a box."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/oqbkx7wdedkna3o/Dumbbell%20Clean%20%26%20Press.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Explosive Side Step Up",
+   "movement": "Stand to the side of the bench, plant the near foot on top and immediately drive explosively up, fully extending that leg and driving the opposite knee up.",
+   "cues": [
+    "\"Drive through the whole top foot\"",
+    "\"Opposite knee punches up\"",
+    "\"Land back down soft\"",
+    "\"Explode — don't grind it out\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Calves",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lower bench, no knee drive."
+    },
+    {
+     "type": "Harder",
+     "text": "Add a hop off the top foot."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Lower the step and skip the drive."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/p5ruwza5kxb1h8e/Bodyweight%20Explosive%20Side%20Step%20Up.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Fitband Biceps Curl",
+   "movement": "Stand on the band with a handle in each hand, palms up. Curl to the shoulders keeping the elbows pinned to the ribs, then lower under control.",
+   "cues": [
+    "\"Elbows glued to the ribs\"",
+    "\"Palms up the whole rep\"",
+    "\"No swinging — body stays still\"",
+    "\"Control the band back down\""
+   ],
+   "muscles_primary": [
+    "Biceps"
+   ],
+   "muscles_secondary": [
+    "Forearms"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Step narrower on the band."
+    },
+    {
+     "type": "Harder",
+     "text": "Step wider for more tension."
+    },
+    {
+     "type": "Elbow Issues",
+     "text": "Reduce the range."
+    }
+   ],
+   "video": "https://youtu.be/Zz2mbJA18Pc?feature=shared",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Fitband Double Pulldown",
+   "movement": "Start hinged at the hips with a fitband in each hand and the arms extended. Pull the bands down and past the sides, then control them back to the start.",
+   "cues": [
+    "\"Arms stay long — pull with the lats\"",
+    "\"Hold the hinge, don't stand up\"",
+    "\"Pull past the hips\"",
+    "\"Slow on the return\""
+   ],
+   "muscles_primary": [
+    "Lats"
+   ],
+   "muscles_secondary": [
+    "Rear Delts",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter band, shorter pull."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the hip each rep."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Reduce the hinge angle."
+    }
+   ],
+   "video": "https://youtu.be/zzYUuk5SPVA?feature=shared",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Fitband High Angle Press Alternating",
+   "movement": "Facing away from the inclined bench with a fitband in each hand held in front of the shoulders, elbows in and the band under tension, press high at an angle above the eyes, fully extending one arm at a time.",
+   "cues": [
+    "\"Press up and across, above the eyes\"",
+    "\"Elbows start in at the ribs\"",
+    "\"Ribs down — no leaning back\"",
+    "\"One arm at a time, full extension\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Chest"
+   ],
+   "muscles_secondary": [
+    "Triceps",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter band, press both together."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at full extension."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Press straight ahead instead of high."
+    }
+   ],
+   "video": "https://www.dropbox.com/scl/fi/m7uk51p07sl03kos46ba9/Fitband-High-Angle-Press-Alternating.mp4?rlkey=ok2xcmup4ne65cz8pjqkk26ma&dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Fitband Upright Row",
+   "movement": "With the fitbands set either side of the bench and crossed, pull the elbows up and back to shoulder height and return under control.",
+   "cues": [
+    "\"Lead with the elbows, not the hands\"",
+    "\"Stop at shoulder height\"",
+    "\"Bands stay close to the body\"",
+    "\"Control the way down\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Traps"
+   ],
+   "muscles_secondary": [
+    "Biceps",
+    "Upper Back"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter band, lower finish."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the top."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Stop the pull at chest height."
+    }
+   ],
+   "video": "https://youtu.be/WGgH3W7wgR4",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "KB 1.5 Stance Anterior Good Morning",
+   "movement": "Hold the KB against the chest with the feet in a 1.5 stance and complete a good morning, hinging the hips back with a flat back.",
+   "cues": [
+    "\"Bell stays pinned to the chest\"",
+    "\"Hips go back, chest points down\"",
+    "\"Front leg takes most of the load\"",
+    "\"Squeeze the glutes to stand\""
+   ],
+   "muscles_primary": [
+    "Hamstrings",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Lower Back",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Square stance, lighter bell."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Shorten the range and keep it light."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/m64ah89wh5yl5a9/Kettlebell%201.5%20Stance%20Anterior%20Good%20Morning.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "KB Bent Over Row1 arm",
+   "movement": "Feet hip-width, hips pushed back toward the rear wall with the back flat and parallel to the ground. Pull the KB to the ribs, lower with control, and repeat.",
+   "cues": [
+    "\"Back flat and parallel — hold that angle\"",
+    "\"Pull to the ribs, elbow close\"",
+    "\"Don't stand up as you pull\"",
+    "\"Lower it under control\""
+   ],
+   "muscles_primary": [
+    "Lats",
+    "Upper Back"
+   ],
+   "muscles_secondary": [
+    "Biceps",
+    "Lower Back"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Hand braced on a bench."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the ribs."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Support the free hand and lighten the bell."
+    }
+   ],
+   "video": "https://www.dropbox.com/scl/fi/v0bm5jo0rled11i1xvt3e/Kettlebell-Bent-Over-Row-1-arm.mp4?rlkey=4wbhlenkfh669notv5bh958w0&dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "KB Figure 8",
+   "movement": "In an athletic stance, pass the kettlebell between the legs in a figure eight, with the palms facing each other on each hand switch.",
+   "cues": [
+    "\"Hinge, don't squat, to pass it through\"",
+    "\"Eyes up, chest tall\"",
+    "\"Smooth hand-offs, no fumbling\"",
+    "\"Keep the bell close to the legs\""
+   ],
+   "muscles_primary": [
+    "Core",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Hamstrings",
+    "Forearms"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter bell and a slower pace."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier bell, continuous rhythm."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Reduce the hinge depth."
+    }
+   ],
+   "video": "https://youtu.be/TojZwnRMQEA?feature=shared",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "KB RDL",
+   "movement": "Stand with the feet hip-width and a bell in each hand held in front of the thighs, knees soft. Keeping the back straight, reach the hips back toward the rear wall as deep as is comfortable, then stand.",
+   "cues": [
+    "\"Hips go back, not down\"",
+    "\"Bells track down the legs\"",
+    "\"Flat back — set it before you move\"",
+    "\"Squeeze the glutes to finish tall\""
+   ],
+   "muscles_primary": [
+    "Hamstrings",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Lower Back",
+    "Forearms"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter bells, shorter range."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Stop where the back would round."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/det49pht781mpx0/Kettlebell%20Deadlift%20%28m%29.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "KB Rotational Press",
+   "movement": "Hold the KB in the rack on one side, pivot on that foot rotating 90 degrees while pressing the bell overhead, then reverse the motion until the bell is safely back in the rack.",
+   "cues": [
+    "\"Pivot the foot as you press\"",
+    "\"Press and turn as one motion\"",
+    "\"Ribs down at lockout\"",
+    "\"Reverse it under control\""
+   ],
+   "muscles_primary": [
+    "Shoulders",
+    "Obliques"
+   ],
+   "muscles_secondary": [
+    "Core",
+    "Glutes"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter bell, press without the pivot."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause overhead at the turn."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Press to chin height only."
+    }
+   ],
+   "video": "https://www.dropbox.com/scl/fi/vn70c2bizcspcbaut35kn/Kettlebell-Rotational-Press.mp4?rlkey=mlodl1aisfqp35f1akrspp2fk&dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "KB Step Back 1 arm Swing",
+   "movement": "Start in a staggered stance with one foot back and the bell in that same hand. Hinge to take the bell between the legs, then snap the hips forward, swinging the bell and stepping forward at the same time. Step back and repeat.",
+   "cues": [
+    "\"Step and snap happen together\"",
+    "\"Hips drive the bell, arm stays a rope\"",
+    "\"Chest height is plenty\"",
+    "\"Reset the stance each rep\""
+   ],
+   "muscles_primary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Swing without the step."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier bell, continuous."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Reduce the hinge depth."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/imf4swv1a5euuck/Kettlebell%20Step%20Back%20Swing%201arm.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "KB Tactical Lunge Alt.",
+   "movement": "Hold the KB by the side and complete a reverse lunge with the opposite foot. Pass the bell underneath the front leg, step forward, and repeat on the opposite side.",
+   "cues": [
+    "\"Lunge first, then pass underneath\"",
+    "\"Chest tall through the pass\"",
+    "\"Clean hand-off under the thigh\"",
+    "\"Stand fully before the next rep\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Core",
+    "Forearms"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter bell, shallower lunge."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom while you pass."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Reduce the lunge depth."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/g2oeg209d0ickbv/Kettlebell%20Tactical%20Lunge.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Med Ball slam",
+   "movement": "Start with the med ball between the feet. Pick it up in a squat and slam by sending the hips back toward the wall behind you.",
+   "cues": [
+    "\"Reach tall, then slam with everything\"",
+    "\"Pick it up with a flat back\"",
+    "\"Send the hips back on the slam\"",
+    "\"Reset between reps\""
+   ],
+   "muscles_primary": [
+    "Lats",
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Glutes",
+    "Shoulders"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Lighter ball and a smaller reach."
+    },
+    {
+     "type": "Harder",
+     "text": "Heavier ball, continuous pace."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Hinge less and keep the ball light."
+    }
+   ],
+   "video": "https://youtu.be/nSxbzG7oY0U",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Plank w/ Shoulder Tap",
+   "movement": "In a high plank, keep the core engaged and the body still as you lift one hand to tap the opposite shoulder, return it to the ground, and alternate sides.",
+   "cues": [
+    "\"Hips stay square — don't rock to tap\"",
+    "\"Feet wide for a stable base\"",
+    "\"Slow taps, tight core\"",
+    "\"Push the floor away with the down arm\""
+   ],
+   "muscles_primary": [
+    "Core",
+    "Shoulders"
+   ],
+   "muscles_secondary": [
+    "Obliques",
+    "Chest"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Knees down, or wider feet."
+    },
+    {
+     "type": "Harder",
+     "text": "Narrow the feet and pause on each tap."
+    },
+    {
+     "type": "Wrist Issues",
+     "text": "Use push-up handles."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/2mh0lxz28829cqj/Plank%20with%20Shoulder%20Tap.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Push UP w/ Narrow to Wide Feet",
+   "movement": "Complete a push up, moving the feet from a narrow to a wide position between reps.",
+   "cues": [
+    "\"Body stays one line as the feet move\"",
+    "\"Elbows back at 45\"",
+    "\"Move the feet at the top, not mid-rep\"",
+    "\"Narrow feet is the harder one\""
+   ],
+   "muscles_primary": [
+    "Chest",
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Triceps",
+    "Shoulders"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Elevate the hands on the bench."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause at the bottom with narrow feet."
+    },
+    {
+     "type": "Wrist Issues",
+     "text": "Use push-up handles."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/ugfggeye37e8s2w/Pushup%20with%20Narrow%20to%20Wide%20Feet.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Push Up Incline",
+   "movement": "Hands on the bench or box with the feet on the floor and the back flat. Lower the chest to the bench and press away, keeping the body in one line.",
+   "cues": [
+    "\"Body moves as one straight line\"",
+    "\"Elbows back at 45, not flared\"",
+    "\"Chest to the bench every rep\"",
+    "\"Hips don't lead or lag\""
+   ],
+   "muscles_primary": [
+    "Chest",
+    "Triceps"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Use a higher surface."
+    },
+    {
+     "type": "Harder",
+     "text": "Lower the surface or go to the floor."
+    },
+    {
+     "type": "Wrist Issues",
+     "text": "Grip the bench edge or use handles."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/j693b52oqsfveo0/Bodyweight%20Pushup%20Incline.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "Push Up to Downward Dog",
+   "movement": "Complete a push up, then keeping the hands and feet where they are, shift the weight back into a downward dog before the next rep.",
+   "cues": [
+    "\"Push the floor away in down dog\"",
+    "\"Heels reach toward the floor\"",
+    "\"Body is one line in the push up\"",
+    "\"Move smoothly between the two\""
+   ],
+   "muscles_primary": [
+    "Chest",
+    "Shoulders"
+   ],
+   "muscles_secondary": [
+    "Core",
+    "Hamstrings"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Hands elevated on the bench."
+    },
+    {
+     "type": "Harder",
+     "text": "Pause three seconds in down dog."
+    },
+    {
+     "type": "Wrist Issues",
+     "text": "Use push-up handles."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/hf0yuwg5vxpjsi8/Bodyweight%20Pushup%20to%20Downward%20Dog.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "SL Bench Hops Hand Supported",
+   "movement": "Begin with the hands on the far end of the bench, hips over the bench and the feet together. Jump both feet over and across the bench, landing softly, and alternate side to side.",
+   "cues": [
+    "\"Hands carry the weight, feet stay light\"",
+    "\"Land soft on the other side\"",
+    "\"Hips stay over the bench\"",
+    "\"Hold a steady rhythm\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Calves"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Step over instead of hopping."
+    },
+    {
+     "type": "Harder",
+     "text": "Speed up and cut ground contact."
+    },
+    {
+     "type": "Wrist Issues",
+     "text": "Use the bench edge or handles."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/uukkwkdzzz5qf68/Bodyweight%20Single%20Leg%20Bench%20Hops%20Alternating%20Hand%20Supported%20.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "TRX Push Up + Fly Combo",
+   "movement": "Hold the handles in front at chest level with straight arms and a slight forward lean. Lower by extending one straight arm outward while bending the other to 90 degrees, then drive both hands back to the start.",
+   "cues": [
+    "\"One arm flies, one arm presses\"",
+    "\"Body stays in one straight line\"",
+    "\"Straps rest on top of the arms\"",
+    "\"Alternate which arm flies\""
+   ],
+   "muscles_primary": [
+    "Chest",
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Shoulders",
+    "Triceps"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Stand more upright."
+    },
+    {
+     "type": "Harder",
+     "text": "Walk the feet forward for a steeper angle."
+    },
+    {
+     "type": "Shoulder Issues",
+     "text": "Shorten the fly range."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/imdj2fhem8q84au/Suspension%20Push%20Up%20Fly%20Combination.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "TRX Squat Jacks",
+   "movement": "Grab the handles with the palms facing each other, drop into a low suspension squat, and jack the feet in and out to hip width, staying low the entire time.",
+   "cues": [
+    "\"Stay low — don't rise between jacks\"",
+    "\"Straps for balance, legs do the work\"",
+    "\"Quick, light feet\"",
+    "\"Chest tall throughout\""
+   ],
+   "muscles_primary": [
+    "Quads",
+    "Glutes"
+   ],
+   "muscles_secondary": [
+    "Calves",
+    "Core"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Step the feet in and out."
+    },
+    {
+     "type": "Harder",
+     "text": "Drop lower and speed up."
+    },
+    {
+     "type": "Knee Issues",
+     "text": "Reduce the squat depth."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/1dcbhttazn0jbjk/Suspension%20Squat%20Jack.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "TRX Standing Ab Rollout",
+   "movement": "Hold the handles in front at chest level with straight arms and a slight forward lean. Tighten the abs and let the hands reach forward as far as is comfortable, then pull back to chest level.",
+   "cues": [
+    "\"Ribs down — the core stops the reach\"",
+    "\"Arms stay straight\"",
+    "\"Only go as far as the plank holds\"",
+    "\"Pull back with the lats and abs\""
+   ],
+   "muscles_primary": [
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Lats",
+    "Shoulders"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Stand more upright and reach less far."
+    },
+    {
+     "type": "Harder",
+     "text": "Walk the feet forward and reach further."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Shorten the reach so the back never arches."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/9l809dtf57i49tv/Suspension%20Ab%20Rollout%20Standing.mp4?dl=0",
+   "video_is_search_fallback": false
+  },
+  {
+   "name": "V-Up Hold",
+   "movement": "Lie on the back with the arms overhead and the legs extended. Sit up and lift the legs, touching the hands to the shins, knees or toes, and hold. When time is up, lower slowly to the floor.",
+   "cues": [
+    "\"Legs and chest rise together\"",
+    "\"Hold the V, don't bounce in it\"",
+    "\"Low back stays down as you lower\"",
+    "\"Breathe in the hold\""
+   ],
+   "muscles_primary": [
+    "Core"
+   ],
+   "muscles_secondary": [
+    "Hip Flexors",
+    "Quads"
+   ],
+   "modifications": [
+    {
+     "type": "Easier",
+     "text": "Bend the knees to shorten the lever."
+    },
+    {
+     "type": "Harder",
+     "text": "Hold longer, arms past the ears."
+    },
+    {
+     "type": "Lower Back Issues",
+     "text": "Keep the knees bent and the range short."
+    }
+   ],
+   "video": "https://www.dropbox.com/s/z3494jqu9y4zuk2/Bodyweight%20V%20Up%20Hold.mp4?dl=0",
+   "video_is_search_fallback": false
   }
  ],
- "exercise_count": 562
+ "exercise_count": 617
 }

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio LFT · 12 / 23 / 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* One dial for the whole app's type. Every font-size below is
+       calc(base * var(--fs)), so "make it bigger" is this number. */
+    --fs: 1.2;
+    --red: #D42B2B; --red-dark: #A01F1F; --black: #0F0F0F;
+    --card: #242424; --card2: #2E2E2E; --border: #3A3A3A;
+    --muted: #999; --yellow: #F5C842; --green: #4CAF50; --blue: #4A9EE8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--black); color: white; font-family: 'Barlow', sans-serif; font-size: calc(23px * var(--fs)); min-height: 100vh; padding-bottom: 40px; }
+  a { color: inherit; }
+  .header { background: var(--red); padding: 14px 16px 12px; display: flex; align-items: center; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; position: sticky; top: 0; z-index: 100; border-bottom: 3px solid var(--red-dark); }
+  .header-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .header-right { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end;
+                  gap: 6px; margin-left: auto; flex-shrink: 0; }
+  .logo-box { width: 40px; height: 40px; flex-shrink: 0; background: white; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: calc(25px * var(--fs)); color: var(--red); letter-spacing: -1px; }
+  .header-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: calc(27px * var(--fs)); letter-spacing: 2px; color: white; text-transform: uppercase; white-space: nowrap; }
+  .header-date { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: calc(19px * var(--fs)); color: white; letter-spacing: 1px; white-space: nowrap; }
+  .header-week { font-family: 'Barlow Condensed', sans-serif; font-size: calc(16px * var(--fs)); color: rgba(255,255,255,0.75); letter-spacing: 1px; text-transform: uppercase; white-space: nowrap; }
+  .focus-badge { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: calc(17px * var(--fs)); letter-spacing: 1px; text-transform: uppercase; padding: 2px 10px; border-radius: 12px; background: rgba(255,255,255,0.18); color: white; }
+  .focus-lower { background: rgba(74,158,232,0.35); }
+  .focus-upper { background: rgba(245,200,66,0.3); color: #3a2e00; }
+  .focus-full { background: rgba(76,175,80,0.35); }
+
+  .cycle-tag { display: inline-block; margin-left: 7px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: calc(16px * var(--fs)); letter-spacing: 1px; text-transform: uppercase; padding: 1px 8px; border-radius: 10px; background: rgba(255,255,255,0.22); color: white; vertical-align: 1px; }
+
+  .lft-wrap { padding: 14px; max-width: 640px; margin: 0 auto; }
+
+  .intro-drawer { background: var(--card); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 12px; overflow: hidden; }
+  .intro-drawer > summary { list-style: none; cursor: pointer; padding: 12px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: calc(22px * var(--fs)); letter-spacing: 1px; text-transform: uppercase; color: #ddd; display: flex; align-items: center; gap: 9px; }
+  .intro-drawer > summary::-webkit-details-marker { display: none; }
+  .intro-drawer > summary:active { background: var(--card2); }
+  .intro-chev { color: var(--red); font-size: calc(18px * var(--fs)); transition: transform 0.15s; display: inline-block; }
+  .intro-drawer[open] .intro-chev { transform: rotate(90deg); }
+  .intro-body { padding: 2px 14px 12px; border-top: 1px solid var(--border); }
+  .intro-line { font-size: calc(20px * var(--fs)); color: #ddd; line-height: 1.45; margin-top: 10px; }
+  .intro-line b { color: var(--yellow); font-weight: 700; }
+  .intro-label { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: calc(16px * var(--fs)); letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); margin-bottom: 1px; }
+  .intro-blank { color: var(--muted); border-bottom: 1px dashed var(--muted); font-style: italic; }
+
+  .cycle-banner { background: var(--card); border-left: 3px solid var(--yellow); border-radius: 0 8px 8px 0; padding: 10px 13px; margin-bottom: 12px; }
+  .cycle-banner-head { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: calc(23px * var(--fs)); letter-spacing: 1px; text-transform: uppercase; color: var(--yellow); }
+  .cycle-type { color: #ffe9a3; font-weight: 700; }
+  .cycle-meta { display: inline-block; font-family: 'Barlow', sans-serif; font-weight: 600; font-size: calc(17px * var(--fs)); letter-spacing: 0.3px; text-transform: none; color: var(--muted); margin-left: 6px; }
+  .cycle-banner-desc { font-size: calc(19.5px * var(--fs)); color: #ccc; line-height: 1.45; margin-top: 4px; }
+  .session-notes { background: var(--card); border-left: 3px solid var(--red); border-radius: 0 8px 8px 0; padding: 11px 13px; font-size: calc(20.5px * var(--fs)); color: #ddd; line-height: 1.5; margin-bottom: 16px; }
+
+  .lft-section { margin-bottom: 16px; }
+  .lft-section-head { display: flex; align-items: center; justify-content: space-between; background: #3d3d3d; border-radius: 8px; padding: 8px 12px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: calc(23px * var(--fs)); letter-spacing: 1.5px; text-transform: uppercase; color: white; margin-bottom: 8px; }
+  .lft-time { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: calc(20px * var(--fs)); color: var(--yellow); letter-spacing: 0.5px; }
+  .lft-section-note { font-size: calc(18.5px * var(--fs)); color: var(--muted); padding: 0 4px 8px; line-height: 1.4; }
+
+  .lft-ex-row { display: flex; gap: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .lft-ex-label { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: calc(22px * var(--fs)); color: var(--red); background: rgba(212,43,43,0.15); border-radius: 6px; padding: 2px 7px; align-self: flex-start; flex-shrink: 0; min-width: 20px; text-align: center; }
+  .lft-ex-body { flex: 1; min-width: 0; }
+  .lft-ex-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+  .lft-ex-name { font-weight: 700; font-size: calc(24px * var(--fs)); text-decoration: none; }
+  /* Only underline names that actually open a demo video — a handful of
+     exercises have no link in the source programming, and underlining
+     those made them look like a tap that had broken. */
+  a.lft-ex-name { border-bottom: 1px solid rgba(255,255,255,0.35); }
+  a.lft-ex-name:active { color: var(--yellow); }
+  .lft-ex-novideo { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: calc(15px * var(--fs)); letter-spacing: 0.8px; text-transform: uppercase; color: var(--muted); border: 1px solid var(--border); border-radius: 9px; padding: 0 7px; white-space: nowrap; }
+  .lft-ex-sr { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: calc(23px * var(--fs)); color: var(--yellow); letter-spacing: 0.5px; }
+  .lft-loc { font-size: calc(16px * var(--fs)); font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: var(--blue); background: rgba(74,158,232,0.15); border-radius: 10px; padding: 1px 8px; }
+  .lft-ex-notes { font-size: calc(20.5px * var(--fs)); color: #bbb; line-height: 1.45; margin-top: 4px; }
+  .lft-ex-cues { list-style: none; margin: 7px 0 0; padding: 7px 0 0; border-top: 1px solid var(--border); }
+  .lft-ex-cues li { position: relative; padding-left: 16px; font-size: calc(19.5px * var(--fs)); font-style: italic; color: var(--yellow); line-height: 1.4; margin-top: 3px; }
+  .lft-ex-cues li::before { content: '“'; position: absolute; left: 0; top: 1px; font-style: normal; font-weight: 700; color: rgba(245,200,66,0.55); }
+  .lft-ex-cues li::after { content: '”'; font-style: normal; color: rgba(245,200,66,0.55); }
+
+  /* The deeper notes: what to watch for and how to load it up or scale it
+     back. Deliberately quieter than the spoken cues above — a coach scans
+     these before the set, they don't shout them during it. */
+  .lft-ex-tech { margin-top: 8px; padding-top: 7px; border-top: 1px dashed var(--border); }
+  .lft-tech-label { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+                    font-size: calc(15px * var(--fs)); letter-spacing: 1.2px; text-transform: uppercase;
+                    color: var(--blue); margin-bottom: 3px; }
+  .lft-ex-tech ul { list-style: none; margin: 0; padding: 0; }
+  .lft-ex-tech li { position: relative; padding-left: 15px; font-size: calc(18px * var(--fs));
+                    color: #cfcfcf; line-height: 1.45; margin-top: 3px; }
+  .lft-ex-tech li::before { content: '▸'; position: absolute; left: 0; top: 0; color: var(--blue); }
+
+  .lft-note-row { display: flex; align-items: flex-start; gap: 8px; background: rgba(245,200,66,0.08); border: 1px dashed rgba(245,200,66,0.4); border-radius: 8px; padding: 8px 12px; margin-bottom: 8px; font-size: calc(19px * var(--fs)); color: var(--yellow); }
+  .lft-note-icon { flex-shrink: 0; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <div class="logo-box">V</div>
+    <div>
+      <div class="header-title">Studio LFT</div>
+      <div class="header-date">12 / 23 / 2026</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <div class="header-week">Week 6<span class="cycle-tag">Power</span></div>
+    <span class="focus-badge focus-upper">Upper</span>
+  </div>
+</div>
+
+<div class="lft-wrap">
+  <details class="intro-drawer">
+    <summary><span class="intro-chev">▸</span>Coach intro &amp; talk track</summary>
+    <div class="intro-body">
+      <div class="intro-line"><span class="intro-label">Welcome</span>Welcome to STUDIO LFT! My name is <span class="intro-blank">your name</span>.</div>
+      <div class="intro-line"><span class="intro-label">Today&#x27;s plan</span>Today's focus is <b>Upper Body</b> and we're in the <b>Power</b> training cycle, week 6 of 6.</div>
+      <div class="intro-line"><span class="intro-label">Safety</span>Please use the catches and spot your partner. If you don't have a partner today, call me over and I'll spot you.</div>
+      <div class="intro-line"><span class="intro-label">Main lift</span>The main movement today is <b>Bench Press and MB Hinged Over Chest Slam</b> — I'll walk you through it right after training prep.</div>
+      <div class="intro-line"><span class="intro-label">Modifications</span>If you need a modification on anything as we go, call me over — there's an option for everyone.</div>
+      <div class="intro-line"><span class="intro-label">Let&#x27;s go</span>Alright — let's get pumped up to LFT!</div>
+    </div>
+  </details>
+
+  <div class="cycle-banner">
+    <div class="cycle-banner-head">Power Cycle
+      <span class="cycle-meta">Block 2 · Week 6 of 6</span>
+    </div>
+    <div class="cycle-banner-desc">An athletic phase that includes explosive and powerlifting-based protocols to increase rate of force production.</div>
+  </div>
+
+  <div class="session-notes">The Main LFT should move fast! Control on the lowering phase. Main LFT and its accessory are the same movement pattern. Make sure to use bench for Chin up and focus eccentric phase. Coach the Lu Raise as a drop set if needed, go lighter deeper into the minute of work.</div>
+
+  <div class="lft-section">
+    <div class="lft-section-head"><span>Training Prep</span><span class="lft-time">6:00</span></div>
+    <div class="lft-section-note">Focus on finding today’s range of motion and activating the supporting muscle groups for the big LFT</div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">1a</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/bkk4mct205yjjmel0dilf/Reverse-Lunge.mov?rlkey=mvtlidjttceoh3zmr0ejmmv6f&amp;st=6yl9dq29&amp;dl=0" target="_blank" rel="noopener">Rack SA Pec Stretch</a><span class="lft-ex-sr">:45 per side</span></div>
+        <div class="lft-ex-notes">On a rack upright, with elbow slightly higher than shoulder. Press chest forward to stretch pec.</div>
+        <ul class="lft-ex-cues"><li>Elbow slightly above the shoulder</li><li>Press the chest forward slowly</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Press the chest forward rather than the arm back — the shoulder joint pays for the latter</li><li>Hold longer rather than pushing harder</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">1b</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/0xcttb4ykj9ewbtewfxdz/Inchworm-With-Pushup.mov?rlkey=j8tqibqhzj965ggxtstm6dpqf&amp;st=jxnx8m0s&amp;dl=0" target="_blank" rel="noopener">Inchworm Push Up</a><span class="lft-ex-sr">1:00</span></div>
+        <div class="lft-ex-notes">Keep core tight and control each step of the movement</div>
+        <ul class="lft-ex-cues"><li>Walk out slow — control every step</li><li>Full push up at the bottom of the walk</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Hips shouldn&#x27;t sag as the hands walk out; that&#x27;s the cue to stop walking</li><li>Add the push-up only when the plank at full reach holds</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">1c</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/jxr8a8gzpjm8c8il4lq1v/Explosive-Horizontal-Band-Press.mov?rlkey=pm8l7sbw22h3eam3gb2uqqg7u&amp;st=1a74yh8n&amp;dl=0" target="_blank" rel="noopener">Explosive Horizontal Band Press</a><span class="lft-ex-sr">1:00</span></div>
+        <div class="lft-ex-notes">One band, switch hands every 5 reps This power movement will apply to the Main LFT in the workout.</div>
+        <ul class="lft-ex-cues"><li>Keep tension on the band the whole set</li><li>Punch out, control back</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Punch out on each rep with the ribs down and no lean into it</li><li>Same band setup both sides; switch at the halfway mark</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">1d</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/w2byroym6i841w22lpljm/Quadruped-T-Spine-Rotation.mov?rlkey=rpv6pnty664r2lf6ngqizq7nd&amp;st=diu3rfue&amp;dl=0" target="_blank" rel="noopener">T-spine Rotation</a><span class="lft-ex-sr">:45 per side</span></div>
+        <div class="lft-ex-notes">Squeeze the shoulder blades together at the top of each movement. Eyes follow the elbow.</div>
+        <ul class="lft-ex-cues"><li>Squeeze the shoulder blades at the top</li><li>Eyes follow the elbow</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>The turn comes from the mid-back with the hips staying still</li><li>Hold the end range for two breaths rather than swinging through</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">1e</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/7yxkshnmhd3ixyn4nh8re/Ball-Slams-From-Kickstand.mp4?rlkey=013q6jtrqnjmyiv90lci0il3x&amp;st=my5cc8k1&amp;dl=0" target="_blank" rel="noopener">Ball Slams from Kickstand</a><span class="lft-ex-sr">1:00</span></div>
+        <div class="lft-ex-notes">Explosively slam ball into the ground from kickstand position for 3 quick reps, rest briefly, go again on other side.</div>
+        <ul class="lft-ex-cues"><li>Slam hard from the kickstand stance</li><li>Three quick reps, then reset and switch</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Back toe is a kickstand only — if it&#x27;s carrying weight the hips won&#x27;t produce any power</li><li>Reset between clusters; continuous slams drop output fast</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lft-section">
+    <div class="lft-section-head"><span>Main LFT</span><span class="lft-time">15:00</span></div>
+    <div class="lft-section-note">Create tension before every lift</div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">2a</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/jh81nqm1jant1ws2h06dw/Barbell-Bench-Press.mov?rlkey=8z9tpak7kuhfxhyuwlhjhdqpe&amp;st=m3dlshck&amp;dl=0" target="_blank" rel="noopener">Bench Press</a><span class="lft-ex-sr">5x3 @80%</span></div>
+        <div class="lft-ex-notes">Shoulders pinching the bench and feet firmly on the ground. Drive out with as much speed as possible. Control on the way down.</div>
+        <ul class="lft-ex-cues"><li>Shoulder blades pinched and down</li><li>Drive the feet into the floor</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Shoulder blades set and feet driving into the floor; the bar path is a slight arc, not straight down</li><li>Pause on the chest before adding load — a bounced rep is not the same rep</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">2b</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/0403rcfl4ivdrmpg36zar/Medball-Hinge-Chest-Slams.mp4?rlkey=ro0ffjkckx5gfchs7cy51etx6&amp;st=4ghaxei4&amp;dl=0" target="_blank" rel="noopener">MB Hinged Over Chest Slam</a><span class="lft-ex-sr">X 5</span></div>
+        <div class="lft-ex-notes">possible. Control on the way down. Back flat, knees bent. Push the ball into the floor as hard as possible on each rep.</div>
+        <ul class="lft-ex-cues"><li>Stay hinged, flat back, knees bent</li><li>Push the ball into the floor hard</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Slam with the chest, not the arms; standing up as you slam loses the position</li><li>Control the ball on the way down — that&#x27;s half the rep</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lft-section">
+    <div class="lft-section-head"><span>Accessory 1</span><span class="lft-time">12:00</span></div>
+    <div class="lft-section-note">Use as much band assistance to hit 5 reps.</div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">3a</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/t0ko3vk0f5duu9nulyzq7/Neutral-Grip-Chin-Ups.mp4?rlkey=j4taydlycj9se329nekywalgq&amp;st=scy8ofz4&amp;dl=0" target="_blank" rel="noopener">Neutral Grip Chin Up</a><span class="lft-ex-sr">X 5 eccentric</span></div>
+        <div class="lft-ex-notes">Use a band as needed across catches. Big/Fast pull to top, SLOOOOOW lower.</div>
+        <ul class="lft-ex-cues"><li>Fast pull to the top, slow lower</li><li>Palms facing each other</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Shoulder blades set before the arms pull, and the chin clears the bar every rep</li><li>Use only as much band as it takes to keep the slow lower honest</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">3b</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/gceti9zrmphpe5lwzc0qd/Diagonal-Band-Pull-Apart.mp4?rlkey=qdknuwgovu95e5vsl1gh6ebzc&amp;st=gdi5lz62&amp;dl=0" target="_blank" rel="noopener">Diagonal Band Pull Apart</a><span class="lft-ex-sr">x 15ea</span><span class="lft-loc">in ALLEY</span></div>
+        <div class="lft-ex-notes">Pull to lower rib cage, squeezing shoulder blades together. One hand going high, the other going low.</div>
+        <ul class="lft-ex-cues"><li>One hand high, one hand low</li><li>Squeeze the shoulder blades together</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Arms stay straight — bending the elbows shortens the range and loses the rear delt</li><li>Even reps both diagonals; shorten your grip for tension rather than shrugging</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-note-row">
+      <span class="lft-note-icon">↳</span>USE Bench for chin up – NOT BOX!
+    </div>
+  </div>
+
+  <div class="lft-section">
+    <div class="lft-section-head"><span>Accessory 2</span><span class="lft-time">12:00</span></div>
+    <div class="lft-section-note">Push to an RIR of 1</div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">4a</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/3cdtnyxf5bktznina53js/SA-DB-Bench-Supported-Row.mov?rlkey=gz6omdw8denqufq4loctbt3ck&amp;st=f1j7ufie&amp;dl=0" target="_blank" rel="noopener">DB 3pt Row</a><span class="lft-ex-sr">x 12e</span><span class="lft-loc">in ALLEY</span></div>
+        <div class="lft-ex-notes">Hand on bench, feet outside of hip width. Pull with some rotation of the torso.</div>
+        <ul class="lft-ex-cues"><li>Hand on the bench, feet wider than the hips</li><li>Pull to the ribs with some torso rotation</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Rotation through the torso is allowed here, but the hips should stay level</li><li>Pause at the ribs before adding DB weight</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">4b</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/cqzb82cpedbgmqqp9z88d/Plank-with-Hip-Rotation.mp4?rlkey=23yib34zcrcdidy1dfsf43kky&amp;st=eti2jpgo&amp;dl=0" target="_blank" rel="noopener">Plank W. Hip Rotations</a><span class="lft-ex-sr">x 20ttl</span><span class="lft-loc">in ALLEY</span></div>
+        <div class="lft-ex-notes">Front plank position, drop hips to either side, keeping upper back engaged, obliques creating the movement</div>
+        <ul class="lft-ex-cues"><li>Drop the hips to each side</li><li>Upper back stays engaged</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>The obliques create the movement — if the shoulders roll, the core has let go</li><li>Slow the rotation rather than adding reps</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lft-section">
+    <div class="lft-section-head"><span>Finisher</span><span class="lft-time">4:00</span></div>
+    
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">F1</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fi/kamhptrgkzwqcm9auij0w/Lu-Raise.mov?rlkey=55d4lh7al79yhdtj92bvewe8v&amp;st=r0d8p41b&amp;dl=0" target="_blank" rel="noopener">Lu Raise</a><span class="lft-ex-sr">1:00</span></div>
+        <div class="lft-ex-notes">Partner A does exercise 1 for 50 seconds then switches with partner B and then repeats for</div>
+        <ul class="lft-ex-cues"><li>Let the hands rotate as the plates go up</li><li>Go light — this is harder than it looks</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Plates travel out and up in one arc to overhead with straight arms</li><li>Light plates only; this is a position exercise, not a strength one</li></ul></div>
+      </div>
+    </div>
+    <div class="lft-ex-row">
+      <div class="lft-ex-label">F2</div>
+      <div class="lft-ex-body">
+        <div class="lft-ex-top"><a class="lft-ex-name" href="https://www.dropbox.com/scl/fo/77v6qmsph74j5pafed92w/AOPdjAo7U497fdoWOiUefL0/2025FEB_MyzoneVideos?dl=0&amp;e=1&amp;preview=V+In+and+Outs.mp4&amp;rlkey=y9elfn0wpd18gdsaoys3wxv32" target="_blank" rel="noopener">V In and Out’s</a><span class="lft-ex-sr">1:00</span></div>
+        <div class="lft-ex-notes">second half</div>
+        <ul class="lft-ex-cues"><li>Legs and chest move together</li><li>Low back stays down on the floor</li></ul>
+        <div class="lft-ex-tech"><span class="lft-tech-label">Form &amp; progression</span><ul><li>Legs and chest move together and the low back stays down</li><li>Bend the knees to shorten the lever before reducing reps</li></ul></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

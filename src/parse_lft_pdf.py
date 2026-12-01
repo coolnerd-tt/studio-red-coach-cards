@@ -43,6 +43,24 @@ MONTHS = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6, "jul": 7,
 SECTION_NAMES = {"Training Prep", "Main LFT", "Accessory 1", "Accessory 2",
                   "Finisher", "LFT 1", "LFT 2", "LFT 3", "LFT 4"}
 
+
+def section_name_of(text: str) -> str | None:
+    """The section a gray bar names, or None if the line isn't a bar.
+
+    Usually the bar holds the bare name, but an author can tack an
+    instruction onto it ("Finisher – USE BENCH not box to get to pull up
+    bar."). Matching only the exact name there loses the whole section: its
+    rows get folded into the section above and the bar's words leak into an
+    exercise name. So accept the name plus a separator and anything after.
+    """
+    t = text.strip()
+    for name in SECTION_NAMES:
+        if t == name:
+            return name
+        if t.startswith(name) and re.match(r"\s*[-–—:,.]", t[len(name):]):
+            return name
+    return None
+
 # Column x-bands are NOT hardcoded: the table has shifted right and widened
 # between monthly exports (July/August start the Exercise column at x=70,
 # September at x=101), so they're read per page from the table's own drawn
@@ -122,10 +140,17 @@ def parse_header(raw: str, year: int, fallback_ym: tuple[int, int] | None = None
     dates = []
     pairs = re.findall(r"([\d/]+)\s+([A-Za-z]+)", date_part)
     if pairs:
+        # A December export runs into the new year, and the page that does
+        # has carried the OLD year written next to the month ("01/02/03 Jan
+        # 2026" on a December 2026 sheet). Trust the running order over the
+        # typed year: a month earlier than the page before it is next year.
+        yr = year
+        if fallback_ym and month_num(pairs[0][1]) < fallback_ym[1]:
+            yr = fallback_ym[0] + 1
         for days_str, month_str in pairs:
             mo = month_num(month_str)
             for d in days_str.split("/"):
-                dates.append(f"{year:04d}-{mo:02d}-{int(d):02d}")
+                dates.append(f"{yr:04d}-{mo:02d}-{int(d):02d}")
     elif re.fullmatch(r"[\d/]+", date_part.strip()) and fallback_ym:
         # Some pages leave the month off altogether ("Week 2 16/17/18 –
         # Brawn B2 ..."). Pages run in date order, so the month is the one
@@ -157,9 +182,21 @@ def parse_header(raw: str, year: int, fallback_ym: tuple[int, int] | None = None
 
 
 def find_header_line(lines) -> str | None:
+    """The "Week 3 02/03 Dec – Power B2 – W3 Day 2 Upper" line at the top.
+
+    It is usually one text run, but the December export splits it: the
+    "B-MARK" tag sits in its own run and the dates and label in another,
+    on the same baseline. Taking only the first run would hand parse_header
+    a bare "B-MARK" with no dates in it, so stitch the rest of the line
+    back on by baseline before returning it.
+    """
     for x0, y, x1, t in lines:
         if re.match(r"^(Week\s*\d+|B-Mark|Deload)", t.strip(), re.I):
-            return t
+            rest = sorted(
+                (ox0, ot) for ox0, oy, ox1, ot in lines
+                if abs(oy - y) < 2 and ox0 > x0
+            )
+            return re.sub(r"\s+", " ", " ".join([t] + [ot for _, ot in rest])).strip()
     return None
 
 
@@ -280,8 +317,8 @@ def find_section_bars(lines, header_y: tuple[float, float]) -> list[tuple[str, f
     """
     out = []
     for x0, y, x1, t in lines:
-        name = t.strip()
-        if name in SECTION_NAMES and not (_near(y, header_y[0], 2) or _near(y, header_y[1], 2)):
+        name = section_name_of(t)
+        if name and not (_near(y, header_y[0], 2) or _near(y, header_y[1], 2)):
             out.append((name, y, y))
     out.sort(key=lambda z: -z[1])
     return out
@@ -475,6 +512,16 @@ def build_row(lines, label, y0, y1, canon, cols, name_y_bounds=None, row_rects=(
     if not name and not setsreps_raw.strip() and notes:
         return {"label": label, "instruction": notes, "notes": ""}
 
+    # Same idea, but with the instruction typed into the Sets x Reps cell
+    # instead ("3c — USE Bench for chin up – NOT BOX!"). A real exercise row
+    # always has a name or a number in that cell, so a nameless row whose
+    # sets cell is pure prose is an instruction too. Catching it on shape
+    # rather than on keywords means the next safety note phrased a new way
+    # still lands as a note instead of a blank exercise.
+    if not name and setsreps_raw.strip() and not re.search(r"\d", setsreps_raw):
+        instruction = re.sub(r"\s+", " ", setsreps_raw).strip()
+        return {"label": label, "instruction": instruction, "notes": notes}
+
     # A location tag ("(in the RACK)") is the one recurring thing that dips
     # out of Sets x Reps into the next row — require the first absorbed
     # fragment to actually look like one, so an unrelated nearby line at a
@@ -649,7 +696,7 @@ def parse_page(page, canon, links: list[tuple[float, float, str]] | None = None,
     # row directly below (same font-descender effect as a wrapped cell's
     # last line) — strip exact section-name lines before any column
     # extraction so they can never leak into a neighboring row's content.
-    content_lines = [l for l in lines if l[3].strip() not in SECTION_NAMES]
+    content_lines = [l for l in lines if section_name_of(l[3]) is None]
 
     rects = page_rects(page)
     cols, table_header_y = detect_columns(rects, lines)
