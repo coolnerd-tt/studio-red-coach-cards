@@ -46,6 +46,17 @@ DEFAULT_MANIFESTS = ROOT / "data" / "day-manifests.json"
 
 # Floor-text noise: closing-NOTES lines share the Bench column's x-band, so drop
 # any reassembled "name" that carries coaching-copy keywords or runs too long.
+# "12 reps -> drop 2 reps each set" — a descending ladder stated by its
+# start and step rather than by the word "ladder".
+# A floor NOTES paragraph that opens with a bare rep count ("NOTES: 10
+# reps - spend time coaching plenty of options...") sets the same count for
+# every movement, with no count in the cells themselves.
+BLANKET_REPS_RE = re.compile(r"^NOTES\s*:\s*(\d{1,2})\s*reps?\b", re.I)
+
+SEQ_LADDER_RE = re.compile(r"ladder[^:\n]{0,40}:\s*(\d{1,2}(?:\s*[-–—]\s*\d{1,2}){2,})", re.I)
+DROP_LADDER_RE = re.compile(
+    r"(\d+)\s*reps?\b[^.]{0,30}?\b(?:drop|decreas|reduc)\w*\s*(?:by\s*)?(\d+)\s*reps?", re.I)
+
 JUNK = re.compile(
     r"Coach|COOL DOWN|10s mark|same weight|weight for|Breathing|guidelines|"
     r"Note how|stations equally|bodyweight|Restart|Ladder|Circuit|switching|recover|NOTES"
@@ -192,7 +203,14 @@ def reptext(tok, kind, ladder) -> str:
     each = bool(tok) and ("e" in tok.lower() or "each" in tok.lower())
     nums = re.findall(r"\d+", tok or "")
     if kind == "LADDER":
-        base = f"LADDER {ladder[0]}→{ladder[1]}" if ladder else "LADDER"
+        if not ladder:
+            base = "LADDER"
+        elif isinstance(ladder, str):
+            base = f"LADDER {ladder}"
+        else:
+            lo, hi, step = (ladder + (1,))[:3] if len(ladder) == 2 else ladder
+            by = f" BY {step}" if step != 1 else ""
+            base = f"LADDER {lo}→{hi}{by}" if hi is not None else f"LADDER FROM {lo}{by}"
         return base + (" · EACH SIDE" if each else "")
     if kind in ("EMOM", "BENCHMARK"):
         return ""  # time- / max-effort-based, no fixed rep count
@@ -252,7 +270,7 @@ def parse_cardio(lines, prof) -> list[dict]:
     return out
 
 
-def parse_format(lines, alltext) -> tuple[str, str]:
+def parse_format(lines, alltext, has_reps: bool = False) -> tuple:
     if "BENCHMARK" in alltext.upper():
         return "BENCHMARK · 3 ROUNDS", "BENCHMARK"
     # Read from the floor block's closing "NOTES:" paragraph down. Its height
@@ -262,26 +280,87 @@ def parse_format(lines, alltext) -> tuple[str, str]:
     note_ys = [y for x, y, t in lines if re.match(r"^NOTES\s*:", t.strip(), re.I)]
     cutoff = min(note_ys) + 1 if note_ys else 110
     bot = " ".join(t for x, y, t in lines if y < cutoff).lower()
-    if "top of every minute" in bot:
+    if "top of every minute" in bot or re.search(r"\bemom\b", bot):
         return "EMOM · 9 MIN", "EMOM"
-    if "ladder" in bot:
+    # A descending ladder is not always called one. New Year's Eve reads
+    # "Countdown to Midnight - 12 reps -> drop 2 reps each set", which named
+    # no format at all and so used to fall through to the EMOM default —
+    # taking the rep counts down with it, since EMOM days render none.
+    if "ladder" in bot or DROP_LADDER_RE.search(bot):
         return "LADDER · 9 MIN", "LADDER"
     if "superset" in bot or "4:30" in bot:
         return "SUPERSET · 4:30 EA", "SUPERSET"
     if "circuit" in bot:
         return "CIRCUIT · 9 MIN", "CIRCUIT"
-    return "EMOM · 9 MIN", "EMOM"
+    # Nothing named a format. A day whose movements carry rep counts is a
+    # station circuit — calling it EMOM would both mislabel it and hide
+    # those reps. Either way the caller reports the page for a human to
+    # check, because this is a guess and the last one shipped wrong.
+    if has_reps:
+        return "CIRCUIT · 9 MIN", "CIRCUIT", True
+    return "EMOM · 9 MIN", "EMOM", True
 
 
 def parse_ladder(lines):
-    bot = " ".join(t for x, y, t in lines if y < 115)
-    s = re.search(r"starting at\s*(\d+)", bot)
-    e = re.search(r"(?:once|until|reach(?:es)?)\s*(\d+)", bot)
-    if s and e:
-        return (int(s.group(1)), int(e.group(1)))
-    if s:
-        return (int(s.group(1)), int(s.group(1)) - 5)
-    return None
+    """(start, end, step) for a rep ladder, or None.
+
+    The sheets state these fully — "Ladder up reps each round by 2 reps
+    starting at 6, ladder back down once round of 12 is complete" — so read
+    the direction, the step and both ends rather than guessing. The old code
+    took "starting at N" and, with no end in sight, assumed N - 5. That was
+    right by luck on some days and wrong on others (it turned a 6-up-to-12
+    ladder into 6 down to 1, and a ladder starting at 4 into one ending at
+    -1). Where the end genuinely isn't stated, say so by returning None for
+    it instead of inventing a number.
+    """
+    # Anchor on the floor NOTES paragraph, as parse_format does: its height
+    # moves with the page, and January 2027's notes are long enough that a
+    # fixed cut-off misses the ladder line entirely.
+    note_ys = [y for x, y, t in lines if re.match(r"^NOTES\s*:", t.strip(), re.I)]
+    cutoff = min(note_ys) + 1 if note_ys else 160
+    bot = " ".join(t for x, y, t in sorted(lines, key=lambda z: -z[1]) if y < cutoff)
+
+    # Best case, the sheet just writes the ladder out: "REP LADDER (each
+    # round, all moves): 6-5-4-3-2-1-2-3-4-5-6". Show exactly that.
+    seq = SEQ_LADDER_RE.search(bot)
+    if seq:
+        return re.sub(r"\s*[-–—]\s*", "-", seq.group(1))
+
+    # "12 reps -> drop 2 reps each set": start and step stated, end implied.
+    drop = DROP_LADDER_RE.search(bot)
+    if drop:
+        start, step = int(drop.group(1)), int(drop.group(2))
+        if step > 0:
+            return (start, start - step * ((start - 1) // step), step)
+
+    # Stop before the cool-down boilerplate every sheet ends with, or its
+    # "~45s each" gets read as a rep count.
+    bot = re.split(r"coach.{0,3}s choice|cool ?down|breathing practice", bot, 1, re.I)[0]
+    m = re.search(r"ladder\b.{0,200}", bot, re.I | re.S)
+    if not m:
+        return None
+    # Durations are not rep counts: "go for the entire 9min segment" must
+    # not offer 9 as the ladder's end.
+    sent = re.sub(r"\d+\s*(?:min(?:ute)?|sec(?:ond)?)s?\b", " ", m.group(0), flags=re.I)
+    sm = re.search(r"starting at\s*(\d+)", sent, re.I)
+    if not sm:
+        return None
+    start = int(sm.group(1))
+    step_m = re.search(r"\bby\s*(\d+)\s*reps?", sent, re.I)
+    step = int(step_m.group(1)) if step_m else 1
+    if step <= 0:
+        step = 1
+    down = bool(re.search(r"ladder\s+down", sent, re.I))
+    up = bool(re.search(r"ladder\s+up", sent, re.I))
+
+    # The end is whichever later number sits on the right side of the start
+    # and lands on the step.
+    for cand in (int(n) for n in re.findall(r"\d+", sent[sm.end():])):
+        if cand == start or abs(cand - start) % step:
+            continue
+        if (down and cand < start) or (up and cand > start) or (not down and not up):
+            return (start, cand, step)
+    return (start, None, step)
 
 
 def parse_warmup(lines, prof) -> list[str]:
@@ -318,15 +397,38 @@ def parse_pdf(pdf_path: Path, canon) -> tuple[list[dict], list[str]]:
             continue
         mm, dd, yy = date.split("/")
         iso = f"{yy}-{mm}-{dd}"
-        fmt, kind = parse_format(L, alltext)
+        # Whether the movements carry rep counts tells parse_format how to
+        # read a page that names no format, so work the columns out first.
+        bhy0 = header_y(L, "BENCH", *prof["bench_header_x"])
+        rhy0 = header_y(L, "RACK", *prof["rack_header_x"])
+        has_reps = any(rep for nm, rep in
+                       col_exercises(L, *prof["bench_name_x"], bhy0) +
+                       col_exercises(L, *prof["rack_name_x"], rhy0))
+        # Some sheets state one rep count for the whole floor in the notes
+        # rather than per movement. Without this the count is simply lost.
+        blanket = next((m.group(1) for x, y, t in L
+                        for m in [BLANKET_REPS_RE.match(t.strip())] if m), None)
+        guessed = False
+        result = parse_format(L, alltext, has_reps or bool(blanket))
+        if len(result) == 3:
+            fmt, kind, guessed = result
+        else:
+            fmt, kind = result
+        if guessed:
+            problems.append(
+                f"{iso} names no class format on the sheet — showing {kind}; "
+                "check the floor NOTES")
         ladder = parse_ladder(L) if kind == "LADDER" else None
         bhy = header_y(L, "BENCH", *prof["bench_header_x"])
         rhy = header_y(L, "RACK", *prof["rack_header_x"])
 
         exs = []
+        blanket_tok = f"({blanket})" if blanket and not has_reps else None
         for nm, rep in col_exercises(L, *prof["bench_name_x"], bhy):
+            rep = rep or blanket_tok
             exs.append({"name": canon(nm), "reps": reptext(rep, kind, ladder), "station": "\U0001F3CB️ Bench"})
         for nm, rep in col_exercises(L, *prof["rack_name_x"], rhy):
+            rep = rep or blanket_tok
             exs.append({"name": canon(nm), "reps": reptext(rep, kind, ladder), "station": "\U0001F535 Rack"})
 
         cardio = parse_cardio(L, prof)

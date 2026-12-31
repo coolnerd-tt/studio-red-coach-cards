@@ -1915,32 +1915,32 @@
       "exercises": [
         {
           "name": "DB Split Squat",
-          "reps": "LADDER 2→6 · EACH SIDE",
+          "reps": "LADDER 2→6 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Push Up",
-          "reps": "LADDER 2→6",
+          "reps": "LADDER 2→6 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Donkey Kicks on Bench",
-          "reps": "LADDER 2→6",
+          "reps": "LADDER 2→6 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Anterior Good Morning",
-          "reps": "LADDER 2→6",
+          "reps": "LADDER 2→6 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Shoulder to Shoulder Press",
-          "reps": "LADDER 2→6 · EACH SIDE",
+          "reps": "LADDER 2→6 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "KB alt. Woodchop to Halo",
-          "reps": "LADDER 2→6",
+          "reps": "LADDER 2→6 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -2500,32 +2500,32 @@
       "exercises": [
         {
           "name": "Bent Knee Alt. Leg Raise",
-          "reps": "LADDER 4→-1 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Row to External Rotation",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Crossbody Reverse Lunge 1arm",
-          "reps": "LADDER 4→-1 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Offset Front Rack Squat",
-          "reps": "LADDER 4→-1 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Ground to Overhead",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Oblique Crunch",
-          "reps": "LADDER 4→-1 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -2689,32 +2689,32 @@
       "exercises": [
         {
           "name": "DB Bird Dog Row",
-          "reps": "LADDER 4→-1 · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Romanian Deadlift",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "Plank with Knee to both elbows",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Push Up Hands on Ball",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Wave Squat",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Mid Row Overhand Grip",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         }
       ],
@@ -2900,32 +2900,32 @@
       "exercises": [
         {
           "name": "Fitband Rotational Row to Press",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Push Press",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Single Arm Deadlift",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Row In Lunge",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Res. Band Pull Aparts",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Lateral Shift with hand switch",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -3089,32 +3089,32 @@
       "exercises": [
         {
           "name": "DB Hip Thrust on Bench",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Arnold Press Seated",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Rotational Row 1arm",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Racked Split Squat",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Drop Squat",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX I-Pull",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🔵 Rack"
         }
       ],
@@ -3494,32 +3494,32 @@
       "exercises": [
         {
           "name": "DB Goblet Bulgarian Split Squat",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Chest Press 1arm Alt.",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Triceps Press",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Res. Band Good Morning",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX High Row",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Biceps Clutch",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -3762,32 +3762,32 @@
       "exercises": [
         {
           "name": "Fitband Anti- Rotation Press",
-          "reps": "LADDER 12→8 · EACH SIDE",
+          "reps": "LADDER 12→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Reverse Lunge with Asymmetrical Load",
-          "reps": "LADDER 12→8 · EACH SIDE",
+          "reps": "LADDER 12→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Pullover",
-          "reps": "LADDER 12→8",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Shoulder to Shoulder Press",
-          "reps": "LADDER 12→8 · EACH SIDE",
+          "reps": "LADDER 12→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Step Back Swing 1 arm",
-          "reps": "LADDER 12→8 · EACH SIDE",
+          "reps": "LADDER 12→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Res. Band Split Stance Row Alt.",
-          "reps": "LADDER 12→8",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -3887,32 +3887,32 @@
       "exercises": [
         {
           "name": "DB Chest Press on Bench",
-          "reps": "LADDER 12→8",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB 1.5 Stance Goblet Squat",
-          "reps": "LADDER 12→8 · EACH SIDE",
+          "reps": "LADDER 12→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Reverse Crunch on bench",
-          "reps": "LADDER 12→8",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Deadlift to High Pull",
-          "reps": "LADDER 12→8",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Power Pull",
-          "reps": "LADDER 12→8 · EACH SIDE",
+          "reps": "LADDER 12→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Anti- Rotation Press",
-          "reps": "LADDER 12→8",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -4893,32 +4893,32 @@
       "exercises": [
         {
           "name": "DB Goblet Dropstep Squat alt.",
-          "reps": "LADDER 12→16",
+          "reps": "LADDER 12→16 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Row in Lunge 1 arm",
-          "reps": "LADDER 12→16 · EACH SIDE",
+          "reps": "LADDER 12→16 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Sprinter Abs",
-          "reps": "LADDER 12→16 · EACH SIDE",
+          "reps": "LADDER 12→16 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "TRX Anti- Rotation Press",
-          "reps": "LADDER 12→16 · EACH SIDE",
+          "reps": "LADDER 12→16 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Alt. Arm KB Swing",
-          "reps": "LADDER 12→16",
+          "reps": "LADDER 12→16 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Biceps Clutch",
-          "reps": "LADDER 12→16",
+          "reps": "LADDER 12→16 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -5591,32 +5591,32 @@
       "exercises": [
         {
           "name": "DB Row to Squat Thrust",
-          "reps": "LADDER 2→-3",
+          "reps": "LADDER 2→6",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Rotational Row 1arm",
-          "reps": "LADDER 2→-3",
+          "reps": "LADDER 2→6",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Goblet Cossack Squat",
-          "reps": "LADDER 2→-3 · EACH SIDE",
+          "reps": "LADDER 2→6 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Clean to Press",
-          "reps": "LADDER 2→-3",
+          "reps": "LADDER 2→6",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Crossbody RDL 1 arm",
-          "reps": "LADDER 2→-3 · EACH SIDE",
+          "reps": "LADDER 2→6 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Ab Tuck to Pike",
-          "reps": "LADDER 2→-3",
+          "reps": "LADDER 2→6",
           "station": "🔵 Rack"
         }
       ],
@@ -5759,32 +5759,32 @@
       "exercises": [
         {
           "name": "DB 1arm Snatch w/ Foot on Bench",
-          "reps": "LADDER 3→-2 · EACH SIDE",
+          "reps": "LADDER 3→6 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Row in Gorilla Alt.",
-          "reps": "LADDER 3→-2 · EACH SIDE",
+          "reps": "LADDER 3→6 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Superman on Bench",
-          "reps": "LADDER 3→-2",
+          "reps": "LADDER 3→6",
           "station": "🏋️ Bench"
         },
         {
           "name": "Alt. Arm KB Swing",
-          "reps": "LADDER 3→-2 · EACH SIDE",
+          "reps": "LADDER 3→6 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Ground to Overhead",
-          "reps": "LADDER 3→-2",
+          "reps": "LADDER 3→6",
           "station": "🔵 Rack"
         },
         {
           "name": "Sprinter Burpee",
-          "reps": "LADDER 3→-2",
+          "reps": "LADDER 3→6",
           "station": "🔵 Rack"
         }
       ],
@@ -5952,32 +5952,32 @@
       "exercises": [
         {
           "name": "DB Incline Press Alt.",
-          "reps": "LADDER 4→8 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Curtsy Lunge",
-          "reps": "LADDER 4→8 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Mountain Climber Cross Body",
-          "reps": "LADDER 4→8",
+          "reps": "LADDER 4→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Plank Toe Tap",
-          "reps": "LADDER 4→8 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Mid Row Underhand Grip",
-          "reps": "LADDER 4→8",
+          "reps": "LADDER 4→8 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Rainbow Slam",
-          "reps": "LADDER 4→8 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -6843,32 +6843,32 @@
       "exercises": [
         {
           "name": "DB 1arm Crossbody Rev. Lunge",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Push Up Sphinx",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Preacher Curl 1 Arm",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Deadstop Swing",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Seated Lat Pull",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Boulder Over",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -6971,32 +6971,32 @@
       "exercises": [
         {
           "name": "DB Squat to Press",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Racked Side Lunge",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12",
           "station": "🏋️ Bench"
         },
         {
           "name": "Rev. Crunch on Bench",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Good Morning",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Inverted Row",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Standing Rollout",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12",
           "station": "🔵 Rack"
         }
       ],
@@ -7257,32 +7257,32 @@
       "exercises": [
         {
           "name": "DB Thruster",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Single Leg Bench Hop Alt. Hand Supported",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Plank Thrust",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Sumo Deadlift",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Get Up",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Overhead Slam",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -7415,32 +7415,32 @@
       "exercises": [
         {
           "name": "DB Hip Thrust",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Plank Row",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Tate Press",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Thruster",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Deadlift High Pull",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Power Slam w/ Hop",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8",
           "station": "🔵 Rack"
         }
       ],
@@ -7704,32 +7704,32 @@
       "exercises": [
         {
           "name": "DB incline Chest Press",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Bent over Row Single Arm",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER 12→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Incline Reverse Fly",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Cossack Squat Low Load",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER 12→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Clean to Press",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Plank Walk",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -8102,32 +8102,32 @@
       "exercises": [
         {
           "name": "Popcorn Squat",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→15",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Rotational Row alt.",
-          "reps": "LADDER 10→5 · EACH SIDE",
+          "reps": "LADDER 10→15 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Elevated Bicycle Crunch",
-          "reps": "LADDER 10→5 · EACH SIDE",
+          "reps": "LADDER 10→15 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Racked Rev. Lunge",
-          "reps": "LADDER 10→5 · EACH SIDE",
+          "reps": "LADDER 10→15 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Chest Slam",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→15",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Toe Tap",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→15",
           "station": "🔵 Rack"
         }
       ],
@@ -8300,32 +8300,32 @@
       "exercises": [
         {
           "name": "DB Goblet Squat 1.5 stance",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER FROM 12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Rear Delt Raise",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Devils Press",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Anterior Good Morning",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Split Jumps",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER FROM 12 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX I-Pull",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -8504,32 +8504,32 @@
       "exercises": [
         {
           "name": "DB Crossbody Curtsy Lunge",
-          "reps": "LADDER 16→11 · EACH SIDE",
+          "reps": "LADDER 16→12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Squeeze Press",
-          "reps": "LADDER 16→11",
+          "reps": "LADDER 16→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Lateral Bench Hops Hand Supported",
-          "reps": "LADDER 16→11 · EACH SIDE",
+          "reps": "LADDER 16→12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB SL RDL",
-          "reps": "LADDER 16→11 · EACH SIDE",
+          "reps": "LADDER 16→12 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Chest Fly",
-          "reps": "LADDER 16→11",
+          "reps": "LADDER 16→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Ab Pike",
-          "reps": "LADDER 16→11",
+          "reps": "LADDER 16→12 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -8705,32 +8705,32 @@
       "exercises": [
         {
           "name": "DB Counterbalance Squat",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Incline Chest Fly alt.",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER FROM 12 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Bodyweight Windmill",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER FROM 12 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB T-Rex Swing",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Power Pull",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER FROM 12 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Ab Tuck",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12",
           "station": "🔵 Rack"
         }
       ],
@@ -8898,32 +8898,32 @@
       "exercises": [
         {
           "name": "DB Rev Lunge to Swing",
-          "reps": "LADDER 4→-1 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Tate Press On Bench",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "V-Up to Jump",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Sumo Deadlift 2arm",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Single Arm Row",
-          "reps": "LADDER 4→-1 · EACH SIDE",
+          "reps": "LADDER 4→8 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Slam",
-          "reps": "LADDER 4→-1",
+          "reps": "LADDER 4→8 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -9084,32 +9084,32 @@
       "exercises": [
         {
           "name": "DB Box Squat",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Chest Press x2 to Pullover x1",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🏋️ Bench"
         },
         {
           "name": "Sprinter Abs on Bench",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "TRX Balance Lunge",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Alt. T-pull and Y-Pull",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→4 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Slam to Burpee",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→4",
           "station": "🔵 Rack"
         }
       ],
@@ -9278,32 +9278,32 @@
       "exercises": [
         {
           "name": "DB RDL To Power Clean",
-          "reps": "LADDER 2→-3",
+          "reps": "LADDER 2→6 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Arnold Press",
-          "reps": "LADDER 2→-3",
+          "reps": "LADDER 2→6 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Reverse Sit Up on Bench",
-          "reps": "LADDER 2→-3",
+          "reps": "LADDER 2→6 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "TRX Split Jump",
-          "reps": "LADDER 2→-3 · EACH SIDE",
+          "reps": "LADDER 2→6 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Inverted Row",
-          "reps": "LADDER 2→-3",
+          "reps": "LADDER 2→6 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Rainbow Slams",
-          "reps": "LADDER 2→-3 · EACH SIDE",
+          "reps": "LADDER 2→6 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -9376,7 +9376,7 @@
     },
     {
       "date": "2026-10-17",
-      "format": "EMOM · 9 MIN",
+      "format": "CIRCUIT · 9 MIN",
       "warmup": [
         "3d Lunge",
         "Downward Dog To runners Lunge",
@@ -9433,32 +9433,32 @@
       "exercises": [
         {
           "name": "DB Chest Press Alt.",
-          "reps": "",
+          "reps": "10 REPS",
           "station": "🏋️ Bench"
         },
         {
           "name": "BW Hip Thrusts",
-          "reps": "",
+          "reps": "10 REPS",
           "station": "🏋️ Bench"
         },
         {
           "name": "Flutter Kicks on bench (ea)",
-          "reps": "",
+          "reps": "10 REPS",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Chest Slam",
-          "reps": "",
+          "reps": "10 REPS",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Sumo Squat to Squat Jump",
-          "reps": "",
+          "reps": "10 REPS",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Plank Walk",
-          "reps": "",
+          "reps": "10 REPS",
           "station": "🔵 Rack"
         }
       ],
@@ -9502,32 +9502,32 @@
       "exercises": [
         {
           "name": "DB Row Neutral Grip on Bench",
-          "reps": "LADDER 6→1 · EACH SIDE",
+          "reps": "LADDER 6→2 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "FitBench Alt. Side Jumps",
-          "reps": "LADDER 6→1",
+          "reps": "LADDER 6→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Alt. Lying Leg Raise",
-          "reps": "LADDER 6→1",
+          "reps": "LADDER 6→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Step Back Swing 1 arm",
-          "reps": "LADDER 6→1 · EACH SIDE",
+          "reps": "LADDER 6→2 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Lat Pull Seated",
-          "reps": "LADDER 6→1",
+          "reps": "LADDER 6→2 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Ground to Overhead",
-          "reps": "LADDER 6→1",
+          "reps": "LADDER 6→2 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -9647,32 +9647,32 @@
       "exercises": [
         {
           "name": "DB Man Maker",
-          "reps": "LADDER",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Anti- Rotation Press",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 12→2 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Fire Hydrant on Bench",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 12→2 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "TRX Pistol Squat Alt.",
-          "reps": "LADDER",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Shoulder to Shoulder Press",
-          "reps": "LADDER",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Ab Tuck to Pike",
-          "reps": "LADDER",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -9752,7 +9752,7 @@
     },
     {
       "date": "2026-10-22",
-      "format": "EMOM · 9 MIN",
+      "format": "CIRCUIT · 9 MIN",
       "warmup": [
         "1:30 Easy",
         "1:30 Moderate"
@@ -9797,32 +9797,32 @@
       "exercises": [
         {
           "name": "DB 1  arm Clean with Step Up",
-          "reps": "",
+          "reps": "8 EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Rear Delt Fly Standing",
-          "reps": "",
+          "reps": "8 REPS",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Push Up to Renegade Row",
-          "reps": "",
+          "reps": "8 REPS",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Racked Split Squat",
-          "reps": "",
+          "reps": "8 EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Alternating Side Plank",
-          "reps": "",
+          "reps": "6 EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Rainbow Slams",
-          "reps": "",
+          "reps": "EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -10163,32 +10163,32 @@
       "exercises": [
         {
           "name": "DB Hip Thrust on Bench",
-          "reps": "LADDER 5→0",
+          "reps": "LADDER FROM 5 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Squeeze Press",
-          "reps": "LADDER 5→0",
+          "reps": "LADDER FROM 5 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Rotational Row alt.",
-          "reps": "LADDER 5→0 · EACH SIDE",
+          "reps": "LADDER FROM 5 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Split Squat to SL Deadlift",
-          "reps": "LADDER 5→0 · EACH SIDE",
+          "reps": "LADDER FROM 5 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Broad Jump Shuffle Back",
-          "reps": "LADDER 5→0",
+          "reps": "LADDER FROM 5 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX I-Pull",
-          "reps": "LADDER 5→0",
+          "reps": "LADDER FROM 5 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -10299,32 +10299,32 @@
       "exercises": [
         {
           "name": "DB Goblet Bulgarian Split Squat",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Inchworm with Push up",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Bench Dips",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Good Morning",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX High Row",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Biceps Clutch",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -10696,32 +10696,32 @@
       "exercises": [
         {
           "name": "DB Step Up alt.",
-          "reps": "LADDER 8→12",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Row in Lunge",
-          "reps": "LADDER 8→12 · EACH SIDE",
+          "reps": "LADDER 8→12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "2way Leg Raise",
-          "reps": "LADDER 8→12 · EACH SIDE",
+          "reps": "LADDER 8→12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Half Push up",
-          "reps": "LADDER 8→12",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Seated Squat Jump",
-          "reps": "LADDER 8→12",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Swing",
-          "reps": "LADDER 8→12",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -10964,32 +10964,32 @@
       "exercises": [
         {
           "name": "DB SL Hip Thrust",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER 12→8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Thruster 1arm Alt.",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER 12→8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Crossover Y Raise",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "TRX Squat Jack",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER 12→8",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Crossbody RDL 1 arm",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER 12→8 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Alligator Pull",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER 12→8 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -11389,32 +11389,32 @@
       "exercises": [
         {
           "name": "Popcorn Squat",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Shoulder Press",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Hollow Rock on Bench",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Lateral Lunge",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→12 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Mid Row Underhand Grip",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Plank w/ KB Pass Thru",
-          "reps": "LADDER 8→3 · EACH SIDE",
+          "reps": "LADDER 8→12 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -11576,32 +11576,32 @@
       "exercises": [
         {
           "name": "DB RDL",
-          "reps": "LADDER",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Power Clean",
-          "reps": "LADDER",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "V-Ups on Bench",
-          "reps": "LADDER",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Squat",
-          "reps": "LADDER",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Push Up Hands on Ball",
-          "reps": "LADDER",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Slam",
-          "reps": "LADDER",
+          "reps": "LADDER 12→8 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -11773,32 +11773,32 @@
       "exercises": [
         {
           "name": "DB Sumo Deadlift",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Push Up to T Stand",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER FROM 12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "V-Up on Bench",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB 1.5 Stance Thruster 1 arm",
-          "reps": "LADDER 12→7 · EACH SIDE",
+          "reps": "LADDER FROM 12 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "Res. Band Long Split Stance Row",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Shoulder Shrug",
-          "reps": "LADDER 12→7",
+          "reps": "LADDER FROM 12 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -12014,32 +12014,32 @@
       "exercises": [
         {
           "name": "Single Leg Hip Thrust",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER FROM 12 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Chest Fly on Bench",
-          "reps": "LADDER",
+          "reps": "LADDER FROM 12",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Hammer Curl",
-          "reps": "LADDER",
+          "reps": "LADDER FROM 12",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Ballistic Row",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER FROM 12 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Balance Lunge",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER FROM 12 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Ab Tuck",
-          "reps": "LADDER",
+          "reps": "LADDER FROM 12",
           "station": "🔵 Rack"
         }
       ],
@@ -12254,32 +12254,32 @@
       "exercises": [
         {
           "name": "DB Lateral Lunge",
-          "reps": "LADDER 20→10",
+          "reps": "LADDER 20→10 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB 2 arm Row in Lunge",
-          "reps": "LADDER 20→10",
+          "reps": "LADDER 20→10 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Single Arm Lateral Raise",
-          "reps": "LADDER 20→10 · EACH SIDE",
+          "reps": "LADDER 20→10 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Gunslinger Swing",
-          "reps": "LADDER 20→10",
+          "reps": "LADDER 20→10 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX T Pull",
-          "reps": "LADDER 20→10",
+          "reps": "LADDER 20→10 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Bicep Clutch",
-          "reps": "LADDER 20→10",
+          "reps": "LADDER 20→10 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -12681,32 +12681,32 @@
       "exercises": [
         {
           "name": "DB SL RDL",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Row in Gorilla",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Skull Crusher on Incline Bench",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Deadstop Swing",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Seated Lat Pull",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Power Slam with Hop",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         }
       ],
@@ -12878,32 +12878,32 @@
       "exercises": [
         {
           "name": "DB Chest Press to Pullover",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Bird Dog Row",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Box Jump",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Curtsy Lunge 1arm",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→2 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Deadlift to High Pull",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→2 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Oblique Crunch",
-          "reps": "LADDER 8→3",
+          "reps": "LADDER 8→2 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -13320,32 +13320,32 @@
       "exercises": [
         {
           "name": "DB Side Lunge to Press",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Superman on Bench",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Sit Up & Reach",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball SL Slam",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Inverted Row",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Split Jump",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -13593,32 +13593,32 @@
       "exercises": [
         {
           "name": "DB SLRDL to Curtsy",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Row in Gorilla Alt.",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Push Up to Downward Dog",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Sumo Deadlift 2arm",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball SL Crunch Standing",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4→8 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Get Up",
-          "reps": "LADDER",
+          "reps": "LADDER 4→8",
           "station": "🔵 Rack"
         }
       ],
@@ -13736,32 +13736,32 @@
       "exercises": [
         {
           "name": "DB Step Up",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 6→12 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Push Press",
-          "reps": "LADDER",
+          "reps": "LADDER 6→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Upright Row",
-          "reps": "LADDER",
+          "reps": "LADDER 6→12 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Sumo Squat to Squat Jump",
-          "reps": "LADDER",
+          "reps": "LADDER 6→12 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Step Back 1 arm Swing",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 6→12 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Ab Tuck",
-          "reps": "LADDER",
+          "reps": "LADDER 6→12 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -14023,32 +14023,32 @@
       "exercises": [
         {
           "name": "DB Reverse Lunge to Swing",
-          "reps": "LADDER 6→1 · EACH SIDE",
+          "reps": "LADDER 6→10 BY 2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Double Pulldown",
-          "reps": "LADDER 6→1",
+          "reps": "LADDER 6→10 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Rear Delt Raise",
-          "reps": "LADDER 6→1",
+          "reps": "LADDER 6→10 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Lateral Shift w/ Hand Switch",
-          "reps": "LADDER 6→1 · EACH SIDE",
+          "reps": "LADDER 6→10 BY 2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Inverted Row",
-          "reps": "LADDER 6→1",
+          "reps": "LADDER 6→10 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Med Ball Clean to Press",
-          "reps": "LADDER 6→1",
+          "reps": "LADDER 6→10 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -14171,32 +14171,32 @@
       "exercises": [
         {
           "name": "DB SL RDL",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 10→5 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Bench Single Arm Row",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 10→5 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Skull Crusher on Bench",
-          "reps": "LADDER",
+          "reps": "LADDER 10→5",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB 2arm Gunslinger Swing",
-          "reps": "LADDER",
+          "reps": "LADDER 10→5",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Seated Lat Pull",
-          "reps": "LADDER",
+          "reps": "LADDER 10→5",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Power Slam with Hop",
-          "reps": "LADDER",
+          "reps": "LADDER 10→5",
           "station": "🔵 Rack"
         }
       ],
@@ -14470,32 +14470,32 @@
       "exercises": [
         {
           "name": "DB Single Leg Hip Thrust",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→4 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Plank Row",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→4 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Tate Press",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→4 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB 2 Hand Squat Clean",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→4 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Rotational Press",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→4 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Power Slam w/ Hop",
-          "reps": "LADDER 10→5",
+          "reps": "LADDER 10→4 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -14578,7 +14578,7 @@
     },
     {
       "date": "2026-12-31",
-      "format": "EMOM · 9 MIN",
+      "format": "LADDER · 9 MIN",
       "warmup": [
         "Alt. Toe touches",
         "Alt. Stepovers Reverse",
@@ -14608,32 +14608,32 @@
       "exercises": [
         {
           "name": "DB Chest Pressx2 + DB Pullover",
-          "reps": "",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Alt SL Bench Hops",
-          "reps": "",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "AB Tuck on Bench",
-          "reps": "",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Deadlift High Pull",
-          "reps": "",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "BW Popcorn Squat",
-          "reps": "",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Figure 8",
-          "reps": "",
+          "reps": "LADDER 12→2 BY 2",
           "station": "🔵 Rack"
         }
       ],
@@ -14783,32 +14783,32 @@
       "exercises": [
         {
           "name": "DB 1arm Crossbody Rev. Lunge",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Crunch Toe Touch on Bench",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🏋️ Bench"
         },
         {
           "name": "Fitband Rotational Row",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Alt Arm Swing",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Atomic Push Up",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Slam to Squat Jump",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🔵 Rack"
         }
       ],
@@ -14996,32 +14996,32 @@
       "exercises": [
         {
           "name": "DB Thruster",
-          "reps": "LADDER",
+          "reps": "LADDER 2-3-4-5-6",
           "station": "🏋️ Bench"
         },
         {
           "name": "Box Jump",
-          "reps": "LADDER",
+          "reps": "LADDER 2-3-4-5-6",
           "station": "🏋️ Bench"
         },
         {
           "name": "Push Up to Toe Tap",
-          "reps": "LADDER",
+          "reps": "LADDER 2-3-4-5-6",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Deadstop Swing",
-          "reps": "LADDER",
+          "reps": "LADDER 2-3-4-5-6",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball SL Slam",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 2-3-4-5-6 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Seated Lat Pull",
-          "reps": "LADDER",
+          "reps": "LADDER 2-3-4-5-6",
           "station": "🔵 Rack"
         }
       ],
@@ -15105,32 +15105,32 @@
       "exercises": [
         {
           "name": "DB Rev. Lunge",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Push Press",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🏋️ Bench"
         },
         {
           "name": "Tuck Jump",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Alt Arm Swing",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Squat",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Hands on Ball Alt. Leg Raise",
-          "reps": "LADDER",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
           "station": "🔵 Rack"
         }
       ],
@@ -15318,32 +15318,32 @@
       "exercises": [
         {
           "name": "DB Chest Press on Bench 1arm",
-          "reps": "LADDER",
+          "reps": "LADDER 2-4-6-4-2",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Squat",
-          "reps": "LADDER",
+          "reps": "LADDER 2-4-6-4-2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Sit Up on Bench",
-          "reps": "LADDER",
+          "reps": "LADDER 2-4-6-4-2",
           "station": "🏋️ Bench"
         },
         {
           "name": "TRX Hinge to Overhead",
-          "reps": "LADDER",
+          "reps": "LADDER 2-4-6-4-2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Suitcase Deadlift",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 2-4-6-4-2 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Row in Gorilla 2 arm",
-          "reps": "LADDER",
+          "reps": "LADDER 2-4-6-4-2",
           "station": "🔵 Rack"
         }
       ],
@@ -15437,32 +15437,32 @@
       "exercises": [
         {
           "name": "Fitband Rotational Row",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Chest Press x2 to Pullover x1",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4-5-6-7-8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Elevated Bicycle Crunch",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🏋️ Bench"
         },
         {
           "name": "TRX Inverted Row",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Pistol Squat Alt.",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Suitcase Deadlift",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🔵 Rack"
         }
       ],
@@ -15712,32 +15712,32 @@
       "exercises": [
         {
           "name": "DB Forward Lunge",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4-5-6-7-8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Row in Lunge",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4-5-6-7-8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "AB Tuck on Bench",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🏋️ Bench"
         },
         {
           "name": "TRX Squat Jump",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Clean to Press",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🔵 Rack"
         },
         {
           "name": "Ball Chest Slam",
-          "reps": "LADDER",
+          "reps": "LADDER 4-5-6-7-8",
           "station": "🔵 Rack"
         }
       ],
@@ -16054,32 +16054,32 @@
       "exercises": [
         {
           "name": "DB 1.5 Stance 1 Arm Thruster",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4-6-8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Pullover",
-          "reps": "LADDER",
+          "reps": "LADDER 4-6-8",
           "station": "🏋️ Bench"
         },
         {
           "name": "Plank Knee to Both Elbows",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4-6-8 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "KB Cossack Squat Low Load",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4-6-8 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Halo",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 4-6-8 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "KB American Swing",
-          "reps": "LADDER",
+          "reps": "LADDER 4-6-8",
           "station": "🔵 Rack"
         }
       ],
@@ -16218,32 +16218,32 @@
       "exercises": [
         {
           "name": "DB Front Rack Lateral Lunge",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 8-6-4-2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Push Press",
-          "reps": "LADDER",
+          "reps": "LADDER 8-6-4-2",
           "station": "🏋️ Bench"
         },
         {
           "name": "Plank Knee to Both Elbows",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 8-6-4-2 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Sumo Squat to Squat Jump",
-          "reps": "LADDER",
+          "reps": "LADDER 8-6-4-2",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Inverted Row",
-          "reps": "LADDER",
+          "reps": "LADDER 8-6-4-2",
           "station": "🔵 Rack"
         },
         {
           "name": "KB Step Back Swing 1 arm",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 8-6-4-2 · EACH SIDE",
           "station": "🔵 Rack"
         }
       ],
@@ -16361,32 +16361,32 @@
       "exercises": [
         {
           "name": "DB Plank Row",
-          "reps": "LADDER",
+          "reps": "LADDER 8-9-10-11-12",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Goblet Squat",
-          "reps": "LADDER",
+          "reps": "LADDER 8-9-10-11-12",
           "station": "🏋️ Bench"
         },
         {
           "name": "DB Russian Twist on Bench",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 8-9-10-11-12 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
           "name": "Ball Push Up",
-          "reps": "LADDER",
+          "reps": "LADDER 8-9-10-11-12",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Balance Lunge w/ Hop",
-          "reps": "LADDER · EACH SIDE",
+          "reps": "LADDER 8-9-10-11-12 · EACH SIDE",
           "station": "🔵 Rack"
         },
         {
           "name": "TRX Ab Tuck to Pike",
-          "reps": "LADDER",
+          "reps": "LADDER 8-9-10-11-12",
           "station": "🔵 Rack"
         }
       ],
