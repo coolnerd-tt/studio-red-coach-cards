@@ -70,7 +70,10 @@ INT_WORD = {6: "Easy", 7: "Moderate", 8: "Hard", 9: "Max", 10: "Max"}
 # coordinates, so pick a coordinate profile from the page's own width rather
 # than maintaining two parsers.
 LEGACY_PROFILE = {
-    "bench_name_x": (35, 100), "bench_header_x": (100, 200),
+    # The upper bound has to clear 102: January 2027 sets the last fragment
+    # of a wrapped name ("... Alt.") just past 100, and at 100 it was clipped
+    # off six movements. A rep token caught here is split back out below.
+    "bench_name_x": (35, 108), "bench_header_x": (100, 200),
     "rack_name_x": (305, 350), "rack_header_x": (380, 470),
     "cardio_time_x": (100, 135), "cardio_intensity_x": (255, 292), "cardio_mz_x": (458, 488),
     "cardio_mult_x": (290, 315), "cardio_y": (395, 570),
@@ -237,7 +240,9 @@ def reptext(tok, kind, ladder) -> str:
 def intensity(s: str) -> str:
     m = re.search(r"(\d+)\s*/\s*10", s)
     if not m:
-        return s.strip()
+        # 09/24 prints "Moderate  – /10": the score is simply missing, so
+        # drop the empty scale rather than ship a dangling "/10".
+        return re.sub(r"\s*[–—-]?\s*/\s*10\s*$", "", " ".join(s.split())).strip()
     n = int(m.group(1))
     # Prefer the word actually printed on the sheet — it occasionally departs
     # from the usual number mapping (e.g. a deliberate "Moderate – 6/10").
@@ -265,7 +270,10 @@ def mz(s: str) -> str:
 MZ_WORDS = ("green", "yellow", "blue", "red", "yell", "max")
 INT_WORDS = ("easy", "moderate", "hard", "max")
 MULT_RE = re.compile(r"^x\s*(\d+)$|^(\d+)\s*x$", re.I)
-TIME_RE = re.compile(r"^[.:]?\d[\d:.]*\s*(?:mile|mi|m)?$", re.I)
+# The first column is a time, a distance or a calorie target: ":30",
+# "1:00", ".3 miles", "20 cals". The plural forms and every "cals" row used
+# to be skipped, dropping a whole working interval off the card.
+TIME_RE = re.compile(r"^[.:]?\d[\d:.]*\s*(?:miles?|mi|cals?|calories?|m)?$", re.I)
 
 
 def cardio_band(lines) -> tuple[float, float] | None:
@@ -281,7 +289,8 @@ def cardio_band(lines) -> tuple[float, float] | None:
     if not tops:
         return None
     top = max(tops) - 4
-    belows = [y for x, y, t in lines if y < top and re.match(r"^NOTES\b", t.strip(), re.I)]
+    belows = [y for x, y, t in lines if y < top
+              and re.match(r"^(?:CARDIO\s+)?NOTES\b", t.strip(), re.I)]
     bottom = max(belows) + 4 if belows else top - 230
     return (bottom, top)
 
@@ -439,11 +448,42 @@ def parse_ladder(lines):
     return (start, None, step, "down" if down else "up" if up else None)
 
 
+CARDIO_CELL_RE = re.compile(
+    r"^[\d:.]+\s*(?:min|sec|mile|mi|cal)?s?\s*(?:easy|moderate|hard|max)?$", re.I)
+# The "Warm Up / (45 seconds / each)" caption that labels the block.
+WARMUP_LABEL_RE = re.compile(r"^(warm\s*up|each\)|\(?\d+\s*sec\w*|\(?each\)?)$", re.I)
+WARMUP_HEADERS = ("BENCH/RACK", "Bikes/Treads", "Treads/Bikes", "BIKES/TREADS")
+
+
 def parse_warmup(lines, prof) -> list[str]:
-    xlo, xhi = prof["warmup_x"]
-    items = [(y, t) for x, y, t in lines if xlo <= x <= xhi and y >= prof["warmup_y0"] and t != "BENCH/RACK"]
-    items.sort(key=lambda z: -z[0])
-    return [t for y, t in items]
+    """The warm-up movements, taken from whichever column holds movements.
+
+    Between 10/22 and 11/03 the sheet swaps its two warm-up columns: the
+    BENCH/RACK movements move to the right and the Treads/Bikes
+    prescriptions to the left. Reading a fixed x-band put "1:30 Easy" on
+    thirteen cards in place of the four movements.
+    """
+    band = [(x, y, t.strip()) for x, y, t in lines if y >= prof["warmup_y0"]
+            and t.strip() and t.strip() not in WARMUP_HEADERS
+            and not WARMUP_LABEL_RE.match(t.strip())]
+    if not band:
+        return []
+
+    # Group the remaining cells into columns, then keep the column whose
+    # cells are movements rather than durations and effort words.
+    cols: list[list[tuple[float, float, str]]] = []
+    for it in sorted(band, key=lambda z: z[0]):
+        if cols and it[0] - cols[-1][-1][0] <= 40:
+            cols[-1].append(it)
+        else:
+            cols.append([it])
+
+    def movement_score(col):
+        return sum(0 if CARDIO_CELL_RE.match(t) else 1 for x, y, t in col)
+
+    best = max(cols, key=movement_score)
+    best.sort(key=lambda z: -z[1])
+    return [t for x, y, t in best]
 
 
 def parse_cardio_note(lines, bhy, top, prof):
@@ -512,7 +552,15 @@ def parse_pdf(pdf_path: Path, canon) -> tuple[list[dict], list[str]]:
 
         cardio = parse_cardio(L, prof)
         if kind == "BENCHMARK" and not cardio:
-            cardio = [{"rounds": "BENCHMARK TEST · MAX DISTANCE"}]
+            # The sheet prints its own row here — "Choose your own
+            # Intensity | Record how far you make it" — which is coaching
+            # instruction, so carry it rather than overwrite it.
+            band = cardio_band(L)
+            said = " · ".join(
+                t.strip() for x, y, t in sorted(L, key=lambda z: z[0])
+                if band and band[0] < y < band[1] and t.strip()
+            ) if band else ""
+            cardio = [{"rounds": said or "BENCHMARK TEST · MAX DISTANCE"}]
         # The January 2027 layout moved the cardio columns ~70pt and every
         # one of its days lost the intensity and zone silently. Never again:
         # an incomplete table is reported, not shipped.

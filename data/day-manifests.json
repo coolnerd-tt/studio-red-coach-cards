@@ -604,6 +604,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "20 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -1478,7 +1483,7 @@
       ],
       "cardio": [
         {
-          "rounds": "BENCHMARK TEST · MAX DISTANCE"
+          "rounds": "Benchmark Test! · Choose your own Intensity · Record how far you make it"
         }
       ],
       "exercises": [
@@ -1530,6 +1535,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "25 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -1634,7 +1644,7 @@
       ],
       "cardio": [
         {
-          "rounds": "BENCHMARK TEST · MAX DISTANCE"
+          "rounds": "Benchmark Test! · Choose your own Intensity · Record how far you make it"
         }
       ],
       "exercises": [
@@ -1831,6 +1841,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": ".2 miles",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -2194,6 +2209,11 @@
           "time": "1:30",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "10 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -2595,6 +2615,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "10 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -2784,6 +2809,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": ".2 miles",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -2990,6 +3020,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "15 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -3196,6 +3231,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": ".2 miles",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -3370,6 +3410,11 @@
           "time": "2:00",
           "intensity": "Moderate 7/10",
           "mz": "Green"
+        },
+        {
+          "time": "15 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -3569,6 +3614,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": ".3 miles",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -3758,6 +3808,11 @@
           "time": "2:00",
           "intensity": "Moderate 7/10",
           "mz": "Green"
+        },
+        {
+          "time": "15 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -3957,6 +4012,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": ".3 miles",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -4587,6 +4647,7 @@
       "date": "2026-08-05",
       "format": "EMOM · 9 MIN",
       "warmup": [
+        "(",
         "Arm Swings Alt.",
         "BW Cossack Squat",
         "Downward Dog to Plank",
@@ -4597,6 +4658,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "20 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -4947,6 +5013,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "25 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -4995,7 +5066,7 @@
       ],
       "cardio": [
         {
-          "rounds": "BENCHMARK TEST · MAX DISTANCE"
+          "rounds": "Benchmark Test! · Choose your own Intensity · Record how far you make it"
         }
       ],
       "exercises": [
@@ -5172,7 +5243,7 @@
       ],
       "cardio": [
         {
-          "rounds": "BENCHMARK TEST · MAX DISTANCE"
+          "rounds": "Benchmark Test! · Choose your own Intensity · Record how far you make it"
         }
       ],
       "exercises": [
@@ -5283,6 +5354,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "10 cals",
+          "intensity": "Max 9/10",
+          "mz": "Red"
         }
       ],
       "exercises": [
@@ -5651,6 +5727,11 @@
           "time": "1:30",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "10 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -6034,6 +6115,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "10 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -6425,6 +6511,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "15 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -6854,6 +6945,11 @@
           "time": "2:00",
           "intensity": "Moderate 7/10",
           "mz": "Green"
+        },
+        {
+          "time": "15 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         },
         {
           "time": ":30",
@@ -7783,6 +7879,11 @@
           "time": ":45",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "15 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -7848,7 +7949,7 @@
         },
         {
           "time": "1:00",
-          "intensity": "Moderate  – /10",
+          "intensity": "Moderate",
           "mz": "Yellow"
         }
       ],
@@ -8178,6 +8279,11 @@
           "time": ":45",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "20 Cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -8575,6 +8681,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "10 cals",
+          "intensity": "Max 9/10",
+          "mz": "Red"
         }
       ],
       "exercises": [
@@ -8697,6 +8808,11 @@
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
+        },
+        {
+          "time": "25cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
         }
       ],
       "exercises": [
@@ -8754,7 +8870,7 @@
       ],
       "cardio": [
         {
-          "rounds": "BENCHMARK TEST · MAX DISTANCE"
+          "rounds": "Benchmark Test! · Choose your own Intensity · Record how far you make it"
         }
       ],
       "exercises": [
@@ -8960,7 +9076,7 @@
       ],
       "cardio": [
         {
-          "rounds": "BENCHMARK TEST · MAX DISTANCE"
+          "rounds": "Benchmark Test! · Choose your own Intensity · Record how far you make it"
         }
       ],
       "exercises": [
@@ -9700,8 +9816,10 @@
       "date": "2026-10-22",
       "format": "CIRCUIT · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Reverse Lunge w/ Rotation",
+        "Down Dog w/ Opp Leg R.",
+        "Bodyweight Good Morning",
+        "Squat Drops"
       ],
       "cardio": [
         {
@@ -9779,8 +9897,10 @@
       "date": "2026-10-23",
       "format": "EMOM · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Lateral Lunge w/ Reach Up",
+        "Leg Cradles Alt.",
+        "Mtn. Climber",
+        "Tuck Jump"
       ],
       "cardio": [
         {
@@ -9841,8 +9961,10 @@
       "date": "2026-10-24",
       "format": "LADDER · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Narrow Stance Squat",
+        "Low Lunge Dynamic Stretch Alt.",
+        "Alt. Arm Circles",
+        "Skater Hops"
       ],
       "cardio": [
         {
@@ -9903,8 +10025,10 @@
       "date": "2026-10-25",
       "format": "SUPERSET · 4:30 EA",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Reverse Lunge w/ Rotation",
+        "Downward Dog w/ Reach",
+        "Bodyweight Good Morning",
+        "Squat Drops"
       ],
       "cardio": [
         {
@@ -9975,8 +10099,10 @@
       "date": "2026-10-26",
       "format": "EMOM · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Lateral Lunge w/ Reach Up",
+        "Leg Cradles Alt.",
+        "Mtn. Climber",
+        "Tuck Jump"
       ],
       "cardio": [
         {
@@ -10034,8 +10160,10 @@
       "date": "2026-10-27",
       "format": "CIRCUIT · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Narrow Stance Squat",
+        "Low Lunge Dynamic Stretch Alt.",
+        "Alt. Arm Circles",
+        "Skater Hops"
       ],
       "cardio": [
         {
@@ -10096,8 +10224,10 @@
       "date": "2026-10-28",
       "format": "LADDER · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Reverse Lunge w/ Rotation",
+        "Down Dog Opp. Reach",
+        "Bodyweight Good Morning",
+        "Squat Drops"
       ],
       "cardio": [
         {
@@ -10150,8 +10280,10 @@
       "date": "2026-10-29",
       "format": "EMOM · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Lateral Lunge w/ Reach Up",
+        "Leg Cradles Alt.",
+        "Mtn. Climber",
+        "Tuck Jump"
       ],
       "cardio": [
         {
@@ -10207,8 +10339,10 @@
       "date": "2026-10-30",
       "format": "LADDER · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Narrow Stance Squat",
+        "Low Lunge Dynamic Stretch Alt.",
+        "Alt. Arm Circles",
+        "Skater Hops"
       ],
       "cardio": [
         {
@@ -10286,8 +10420,10 @@
       "date": "2026-10-31",
       "format": "SUPERSET · 4:30 EA",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Reverse Lunge w/ Rotation",
+        "Down Dog w/Leg Reach",
+        "Bodyweight Good Morning",
+        "Squat Drops"
       ],
       "cardio": [
         {
@@ -10353,8 +10489,10 @@
       "date": "2026-11-01",
       "format": "EMOM · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Lateral Lunge w/ Reach Up",
+        "Leg Cradles Alt.",
+        "Mtn. Climber",
+        "Tuck Jump"
       ],
       "cardio": [
         {
@@ -10407,8 +10545,10 @@
       "date": "2026-11-02",
       "format": "CIRCUIT · 9 MIN",
       "warmup": [
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Narrow Stance Squat",
+        "Low Lunge Dynamic Stretch Alt.",
+        "Alt. Arm Circles",
+        "Skater Hops"
       ],
       "cardio": [
         {
@@ -10477,9 +10617,10 @@
       "date": "2026-11-03",
       "format": "LADDER · 9 MIN",
       "warmup": [
-        "Bikes/Treads",
-        "1:30 Easy",
-        "1:30 Moderate"
+        "Reverse Lunge w/ Rotation",
+        "Downward Dog w/ Reach",
+        "Bodyweight Good Morning",
+        "Squat Drops"
       ],
       "cardio": [
         {
@@ -11026,6 +11167,11 @@
         "Seal Jacks"
       ],
       "cardio": [
+        {
+          "time": "15 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
         {
           "time": "1:00",
           "intensity": "Easy 6/10",
@@ -14725,6 +14871,11 @@
       ],
       "cardio": [
         {
+          "time": "10 cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
@@ -14805,8 +14956,8 @@
           "station": "🏋️ Bench"
         },
         {
-          "name": "Fitband Rotational Row",
-          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6",
+          "name": "Fitband Rotational Row alt.",
+          "reps": "LADDER 6-5-4-3-2-1-2-3-4-5-6 · EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
@@ -14879,7 +15030,7 @@
         },
         {
           "name": "DB Pullover Bridge on Bench",
-          "reps": "",
+          "reps": "6 REPS",
           "station": "🏋️ Bench"
         },
         {
@@ -15024,8 +15175,8 @@
           "station": "🏋️ Bench"
         },
         {
-          "name": "Lunge Off Bench",
-          "reps": "6 REPS",
+          "name": "Lunge Off Bench Alt.",
+          "reps": "6 EACH SIDE",
           "station": "🏋️ Bench"
         },
         {
@@ -15130,6 +15281,11 @@
           "mz": "Green"
         },
         {
+          "time": "10 cals",
+          "intensity": "Max 9/10",
+          "mz": "Red"
+        },
+        {
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
@@ -15142,7 +15298,7 @@
           "station": "🏋️ Bench"
         },
         {
-          "name": "DB Pullover to Chest Press to Sit",
+          "name": "DB Pullover to Chest Press to Sit up",
           "reps": "",
           "station": "🏋️ Bench"
         },
@@ -15274,7 +15430,7 @@
       "exercises": [
         {
           "name": "DB Sumo Deadlift 2arm",
-          "reps": "",
+          "reps": "6 REPS",
           "station": "🏋️ Bench"
         },
         {
@@ -15284,7 +15440,7 @@
         },
         {
           "name": "DB Squeeze Press",
-          "reps": "",
+          "reps": "6 REPS",
           "station": "🏋️ Bench"
         },
         {
@@ -15474,7 +15630,7 @@
       ],
       "exercises": [
         {
-          "name": "DB Chest Press on Bench 1arm",
+          "name": "DB Chest Press on Bench 1arm Alt.",
           "reps": "LADDER 2-4-6-4-2",
           "station": "🏋️ Bench"
         },
@@ -15623,7 +15779,7 @@
       ],
       "exercises": [
         {
-          "name": "Fitband Rotational Row",
+          "name": "Fitband Rotational Row alt.",
           "reps": "LADDER 4-5-6-7-8",
           "station": "🏋️ Bench"
         },
@@ -15712,7 +15868,7 @@
       "exercises": [
         {
           "name": "DB Goblet Squat",
-          "reps": "",
+          "reps": "8 REPS",
           "station": "🏋️ Bench"
         },
         {
@@ -16157,7 +16313,7 @@
       "exercises": [
         {
           "name": "DB Goblet Squat",
-          "reps": "",
+          "reps": "8 REPS",
           "station": "🏋️ Bench"
         },
         {
@@ -16172,7 +16328,7 @@
         },
         {
           "name": "DB Tate Press",
-          "reps": "",
+          "reps": "8 REPS",
           "station": "🏋️ Bench"
         },
         {
@@ -16499,6 +16655,11 @@
       ],
       "cardio": [
         {
+          "time": "10cals",
+          "intensity": "Hard 8/10",
+          "mz": "Yellow"
+        },
+        {
           "time": "1:00",
           "intensity": "Easy 6/10",
           "mz": "Blue"
@@ -16647,7 +16808,7 @@
           "station": "🏋️ Bench"
         },
         {
-          "name": "DB Row in Gorilla",
+          "name": "DB Row in Gorilla Alt.",
           "reps": "",
           "station": "🏋️ Bench"
         },
