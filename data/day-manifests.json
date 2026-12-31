@@ -14639,6 +14639,1758 @@
       ],
       "source_file": "STUDIO RED HIIT Programming December 2026.pdf p.31",
       "cardio_note": "Countdown to Midnight: six quick rounds of Moderate, Max, Easy work your glycolysis (the burn) system. Cue them to make the sixth Max match the first, then reset on the:30 Easy. Adjust and pace themselves knowing there are 6 cycles."
+    },
+    {
+      "date": "2027-01-01",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Bootstrapper",
+        "Buttkicks",
+        "Bodyweight Plank Row",
+        "Mummy Jacks"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Crossbody Curtsy Lunge 1arm",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Sumo Deadlift 2arm",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Chest Press 1arm Alt.",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Row in Gorilla",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Get Up",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Ab Tuck to Pike",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.2"
+    },
+    {
+      "date": "2027-01-02",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "BW Sumo Squat",
+        "Inverted Toe Touch",
+        "Arm Swings Alt.",
+        "BW Lateral Lunges"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Man Maker",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Rev. Crunch on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Squat – Lunge Combo",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX Crossing Balance",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Deadlift to High Pull",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX 3 Way Row",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.3"
+    },
+    {
+      "date": "2027-01-03",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "World’s Greatest Stretch",
+        "Plank Knee to Elbow",
+        "High Knees",
+        "Squat Jack"
+      ],
+      "cardio": [
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB 1arm Crossbody Rev. Lunge",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Crunch Toe Touch on Bench",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Rotational Row",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Alt Arm Swing",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Atomic Push Up",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Slam to Squat Jump",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.4"
+    },
+    {
+      "date": "2027-01-04",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Bootstrapper",
+        "Buttkicks",
+        "Bodyweight Plank Row",
+        "Mummy Jacks"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB 1.5 Stance Goblet Squat",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Bent over Triceps Kickback",
+          "reps": "12 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Pullover Bridge on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Downward Dog w/ Opposite Leg Reach",
+          "reps": "12 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Goblet Reverse Lunge",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "BW Skater Hops",
+          "reps": "12 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Push Press",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Biceps Clutch",
+          "reps": "12 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.5"
+    },
+    {
+      "date": "2027-01-05",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "BW Sumo Squat",
+        "Inverted Toe Touch",
+        "Arm Swings Alt.",
+        "BW Lateral Lunges"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Single Arm Devils Press Alt.",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "AB Tuck on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Reverse Lunge",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Swing with Lateral Step",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX 3 Way Row",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Res. Band Diagonal Pull Apart Alt.",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.6"
+    },
+    {
+      "date": "2027-01-06",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "World’s Greatest Stretch",
+        "Plank Knee to Elbow",
+        "High Knees",
+        "Squat Jack"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Hip Thrust",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Lunge Off Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Bird Dog Row",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Goblet Squat",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Chest Press",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Slam",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.7"
+    },
+    {
+      "date": "2027-01-07",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Bootstrapper",
+        "Buttkicks",
+        "Bodyweight Plank Row",
+        "Mummy Jacks"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Thruster",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Box Jump",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Push Up to Toe Tap",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Deadstop Swing",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball SL Slam",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Seated Lat Pull",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.8"
+    },
+    {
+      "date": "2027-01-08",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "BW Sumo Squat",
+        "Inverted Toe Touch",
+        "Arm Swings Alt.",
+        "BW Lateral Lunges"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Crossbody Curtsy Lunge 1arm",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Pullover to Chest Press to Sit",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "AB Tuck on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Alt. Jump Lunge",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX 3 Way Row",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Rainbow Slam",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.9"
+    },
+    {
+      "date": "2027-01-09",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "World’s Greatest Stretch",
+        "Plank Knee to Elbow",
+        "High Knees",
+        "Squat Jack"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Rev. Lunge",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Push Press",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Tuck Jump",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Alt Arm Swing",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Squat",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Hands on Ball Alt. Leg Raise",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.10"
+    },
+    {
+      "date": "2027-01-10",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Bootstrapper",
+        "Buttkicks",
+        "Bodyweight Plank Row",
+        "Mummy Jacks"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Sumo Deadlift 2arm",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Tuck Jump",
+          "reps": "15 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Squeeze Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Bent over Triceps Kickback",
+          "reps": "15 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Offset Front Rack Squat",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Y & T Pull Alt.",
+          "reps": "15 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Inverted Row",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Goblet Reverse Lunge",
+          "reps": "15 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.11"
+    },
+    {
+      "date": "2027-01-11",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "BW Sumo Squat",
+        "Inverted Toe Touch",
+        "Arm Swings Alt.",
+        "BW Lateral Lunges"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Squeeze Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Alt. Snatch",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Bw Bench Crossover",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Tactical Lunge",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Push Up",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Crossing Balance",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.12"
+    },
+    {
+      "date": "2027-01-12",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "World’s Greatest Stretch",
+        "Plank Knee to Elbow",
+        "High Knees",
+        "Squat Jack"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Sumo Deadlift 2arm",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Lateral Lunge",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Bird Dog Row",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Res. Band Overhead Squat",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Chest Press",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Alligator Pull",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.13"
+    },
+    {
+      "date": "2027-01-13",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Bootstrapper",
+        "Buttkicks",
+        "Bodyweight Plank Row",
+        "Mummy Jacks"
+      ],
+      "cardio": [
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Chest Press on Bench 1arm",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Squat",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Sit Up on Bench",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX Hinge to Overhead",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Suitcase Deadlift",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Row in Gorilla 2 arm",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.14"
+    },
+    {
+      "date": "2027-01-14",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Drop Squat",
+        "Alt Leg Sweep",
+        "Down Dog w/Foot Pedal",
+        "Skater Hops"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Reverse Lunge to Step Up",
+          "reps": "6 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Explosive Bench Press Up",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Leg Raises on bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Single Arm Swing",
+          "reps": "6 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX High Row",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "BW Mountain Climber",
+          "reps": "6 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.15"
+    },
+    {
+      "date": "2027-01-15",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Mummy Jacks",
+        "Bodyweight Plank Row",
+        "Alt. Toe Touches",
+        "Drop Squat"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Fitband Rotational Row",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Chest Press x2 to Pullover x1",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Elevated Bicycle Crunch",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX Inverted Row",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Pistol Squat Alt.",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Suitcase Deadlift",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.16"
+    },
+    {
+      "date": "2027-01-16",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Alt. Leg Cradles",
+        "Cossack Squat",
+        "Alt. Toe Touches",
+        "Butt Kicks"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Goblet Squat",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Preacher Curl 1 Arm",
+          "reps": "10 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Row in Lunge",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Squeeze Press",
+          "reps": "10 REPS",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Goblet Reverse Lunge",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Halo",
+          "reps": "10 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Vertical Clean",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Oblique Crunch",
+          "reps": "10 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.17"
+    },
+    {
+      "date": "2027-01-17",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Drop Squat",
+        "Alt Leg Sweep",
+        "Down Dog w/Foot Pedal",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": "1:00",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": "1:00",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": "1:00",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": "1:00",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": "1:00",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Devils Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Alt. Pull downs",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "V-Up to Jump",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Swing w/ Lateral Step Alt.",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Get Up",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Around the world lunge",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.18"
+    },
+    {
+      "date": "2027-01-18",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Mummy Jacks",
+        "Bodyweight Plank Row",
+        "Alt. Toe Touches",
+        "Drop Squat"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Push Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Crossbody Curtsy Lunge 1arm",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Plank Row",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Dual Rack Front Squat",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Suitcase Deadlift",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Ground to Overhead",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.19"
+    },
+    {
+      "date": "2027-01-19",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Alt. Leg Cradles",
+        "Cossack Squat",
+        "Alt. Toe Touches",
+        "Butt Kicks"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Forward Lunge",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Row in Lunge",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "AB Tuck on Bench",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX Squat Jump",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Clean to Press",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Chest Slam",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.20"
+    },
+    {
+      "date": "2027-01-20",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Drop Squat",
+        "Alt Leg Sweep",
+        "Down Dog w/Foot Pedal",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB 1arm Snatch w/ Foot on Bench",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Squeeze Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Lunge off Bench Alt.",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Squat",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX High Row",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Torso Rotation Short lever",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.21"
+    },
+    {
+      "date": "2027-01-21",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Mummy Jacks",
+        "Bodyweight Plank Row",
+        "Alt. Toe Touches",
+        "Drop Squat"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Farmer Carry Knee Raise in Place",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Squeeze Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Supermans on Bench",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball SL Crunch Standing",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Plank Walk",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "BW Curtsy Lunge Alt.",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.22"
+    },
+    {
+      "date": "2027-01-22",
+      "format": "SUPERSET · 4:30 EA",
+      "warmup": [
+        "Alt. Leg Cradles",
+        "Cossack Squat",
+        "Alt. Toe Touches",
+        "Butt Kicks"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Goblet Squat",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Anti- Rotation Press",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Bird Dog Row w/ Leg Lift",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Tate Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Deadstop Swing",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Reverse Lunge w/ Rotation",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Lat Pull Seated",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Slam",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.23"
+    },
+    {
+      "date": "2027-01-23",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Drop Squat",
+        "Alt Leg Sweep",
+        "Down Dog w/Foot Pedal",
+        "Skater Hops"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Thruster 1arm Alt.",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Hip Thrust",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Suitcase Deadlift",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX Ab Tuck to Pike",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "BW YTI in Hip Hinge",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Toe Tap",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.24"
+    },
+    {
+      "date": "2027-01-24",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Mummy Jacks",
+        "Bodyweight Plank Row",
+        "Alt. Toe Touches",
+        "Drop Squat"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Squat w/ Step",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Plank with Shoulder Tap Feet Elevated",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Flutter Kick on Bench",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Reverse Lunge w/ Rotation and Lift Alt.",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Low Row",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Ground to Overhead",
+          "reps": "8 REPS",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.25"
+    },
+    {
+      "date": "2027-01-25",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Alt. Leg Cradles",
+        "Cossack Squat",
+        "Alt. Toe Touches",
+        "Butt Kicks"
+      ],
+      "cardio": [
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB 1.5 Stance 1 Arm Thruster",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Pullover",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Plank Knee to Both Elbows",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Cossack Squat Low Load",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Halo",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB American Swing",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.26"
+    },
+    {
+      "date": "2027-01-26",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "Drop Squat",
+        "Alt Leg Sweep",
+        "Down Dog w/Foot Pedal",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Reverse Lunge to Step Up",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Hip Thrust",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Sprinter Abs on Bench",
+          "reps": "8 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "TRX Split Jump",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Suitcase Deadlift",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX I-Y-T Pull",
+          "reps": "8 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.27"
+    },
+    {
+      "date": "2027-01-27",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "Mummy Jacks",
+        "Bodyweight Plank Row",
+        "Alt. Toe Touches",
+        "Drop Squat"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "Fitband Alt. Pull downs",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Squeeze Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Alt. Curl w/ hold at 90",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Alt Arm Swing",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Chest Press",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Farmer Carry Knee Raise in Place",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.28"
+    },
+    {
+      "date": "2027-01-28",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Overhead Squat",
+        "Lateral Lunge w/ Reach Up",
+        "YTI in Hip Hinge",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":45",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Front Rack Lateral Lunge",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Push Press",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Plank Knee to Both Elbows",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Sumo Squat to Squat Jump",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Inverted Row",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Step Back Swing 1 arm",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.29"
+    },
+    {
+      "date": "2027-01-29",
+      "format": "EMOM · 9 MIN",
+      "warmup": [
+        "World’s Greatest Stretch",
+        "Curtsy Lunge",
+        "Butt Kicks",
+        "High Knees"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Chest Press",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Row in Gorilla",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Hammer Curl",
+          "reps": "",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Ground to Overhead",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "KB Side Step Swing",
+          "reps": "",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball Squat",
+          "reps": "",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.30"
+    },
+    {
+      "date": "2027-01-30",
+      "format": "CIRCUIT · 9 MIN",
+      "warmup": [
+        "BW 3D Lunge",
+        "Leg Cradles Alt.",
+        "Alt. Toe Touches",
+        "Explosive Jacks"
+      ],
+      "cardio": [],
+      "exercises": [
+        {
+          "name": "DB Forward alt. Lunge",
+          "reps": "10 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB offset Rack Squat",
+          "reps": "10 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Fitband Rotational Row to Press",
+          "reps": "10 EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "KB Single Arm Swing",
+          "reps": "10 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Power Pull",
+          "reps": "10 EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "Ball SL Crunch Standing",
+          "reps": "10 EACH SIDE",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.31"
+    },
+    {
+      "date": "2027-01-31",
+      "format": "LADDER · 9 MIN",
+      "warmup": [
+        "Overhead Squat",
+        "Lateral Lunge w/ Reach Up",
+        "YTI in Hip Hinge",
+        "Skater Hops"
+      ],
+      "cardio": [
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        },
+        {
+          "time": ":30",
+          "intensity": "",
+          "mz": ""
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB Plank Row",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Goblet Squat",
+          "reps": "LADDER",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "DB Russian Twist on Bench",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🏋️ Bench"
+        },
+        {
+          "name": "Ball Push Up",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Balance Lunge w/ Hop",
+          "reps": "LADDER · EACH SIDE",
+          "station": "🔵 Rack"
+        },
+        {
+          "name": "TRX Ab Tuck to Pike",
+          "reps": "LADDER",
+          "station": "🔵 Rack"
+        }
+      ],
+      "source_file": "STUDIO RED HIIT Programming January 2027.pdf p.32"
     }
   ]
 }
