@@ -51,7 +51,8 @@ DEFAULT_MANIFESTS = ROOT / "data" / "day-manifests.json"
 # A floor NOTES paragraph that opens with a bare rep count ("NOTES: 10
 # reps - spend time coaching plenty of options...") sets the same count for
 # every movement, with no count in the cells themselves.
-BLANKET_REPS_RE = re.compile(r"^NOTES\s*:\s*(\d{1,2})\s*reps?\b", re.I)
+BLANKET_REPS_RE = re.compile(
+    r"^NOTES\s*:\s*(\d{1,2})\s*reps?\b|(\d{1,2})\s*reps?\s+on\s+every\s+move", re.I)
 
 SEQ_LADDER_RE = re.compile(r"ladder[^:\n]{0,40}:\s*(\d{1,2}(?:\s*[-–—]\s*\d{1,2}){2,})", re.I)
 DROP_LADDER_RE = re.compile(
@@ -208,12 +209,26 @@ def reptext(tok, kind, ladder) -> str:
         elif isinstance(ladder, str):
             base = f"LADDER {ladder}"
         else:
-            lo, hi, step = (ladder + (1,))[:3] if len(ladder) == 2 else ladder
+            lo, hi, step, *rest = (tuple(ladder) + (1,))[:3] + tuple(ladder[3:]) \
+                if len(ladder) >= 3 else (ladder[0], ladder[1], 1)
+            direction = rest[0] if rest else None
             by = f" BY {step}" if step != 1 else ""
-            base = f"LADDER {lo}→{hi}{by}" if hi is not None else f"LADDER FROM {lo}{by}"
+            if hi is not None:
+                base = f"LADDER {lo}→{hi}{by}"
+            else:
+                # No end stated. Direction still matters: an up-ladder and a
+                # down-ladder from 12 are opposite workouts and used to
+                # render identically.
+                word = {"down": "DOWN ", "up": "UP "}.get(direction, "")
+                base = f"LADDER {word}FROM {lo}{by}"
         return base + (" · EACH SIDE" if each else "")
     if kind in ("EMOM", "BENCHMARK"):
-        return ""  # time- / max-effort-based, no fixed rep count
+        # Usually time- or max-effort-based with no fixed count, but when the
+        # sheet does print one for a movement ("Ball Slam to Burpee (8)"),
+        # that is real instruction and used to be thrown away.
+        if not nums:
+            return "EACH SIDE" if each else ""
+        return f"{nums[0]} EACH SIDE" if each else f"{nums[0]} REPS"
     if not nums:
         return "EACH SIDE" if each else ""
     return f"{nums[0]} EACH SIDE" if each else f"{nums[0]} REPS"
@@ -226,47 +241,108 @@ def intensity(s: str) -> str:
     n = int(m.group(1))
     # Prefer the word actually printed on the sheet — it occasionally departs
     # from the usual number mapping (e.g. a deliberate "Moderate – 6/10").
+    # "Blue – 6/10" is a colour typed where the effort word belongs; the
+    # number is unambiguous, so read the word from it.
     wm = re.search(r"(easy|moderate|hard|max)", s.lower())
     word = wm.group(1).capitalize() if wm else INT_WORD.get(n, "Moderate")
     return f"{word} {n}/10"
 
 
+# The sheets carry a few recurring typos in the MZ Color column. Correct the
+# ones whose intent is unambiguous, and leave anything else exactly as
+# printed so a real change in the programming is never papered over.
+MZ_FIX = {"max": "Red", "geen": "Green", "yell": "Yellow", "gren": "Green",
+          "bleu": "Blue", "yelow": "Yellow"}
+ZONE_OF_EFFORT = {6: "Blue", 7: "Green", 8: "Yellow", 9: "Red"}
+ZONE_OF_WORD = {"easy": "Blue", "moderate": "Green", "hard": "Yellow", "max": "Red"}
+
+
 def mz(s: str) -> str:
     s = s.strip()
-    return "Red" if s.lower() == "max" else s.capitalize()
+    return MZ_FIX.get(s.lower().rstrip("."), s.capitalize())
+
+
+MZ_WORDS = ("green", "yellow", "blue", "red", "yell", "max")
+INT_WORDS = ("easy", "moderate", "hard", "max")
+MULT_RE = re.compile(r"^x\s*(\d+)$|^(\d+)\s*x$", re.I)
+TIME_RE = re.compile(r"^[.:]?\d[\d:.]*\s*(?:mile|mi|m)?$", re.I)
+
+
+def cardio_band(lines) -> tuple[float, float] | None:
+    """(bottom, top) of the Treadmills | Bikes table, read off the page.
+
+    The column x-bands used to be hardcoded per layout and picked by page
+    width. They were wrong for January 2027, whose columns sit ~70pt left of
+    the others — every January day lost its intensity and MZ colour, and
+    thirteen lost the table entirely. Anchor on the table's own header and
+    on the cardio NOTES paragraph below it instead.
+    """
+    tops = [y for x, y, t in lines if re.search(r"MZ\s*Colou?r|Intensity", t, re.I)]
+    if not tops:
+        return None
+    top = max(tops) - 4
+    belows = [y for x, y, t in lines if y < top and re.match(r"^NOTES\b", t.strip(), re.I)]
+    bottom = max(belows) + 4 if belows else top - 230
+    return (bottom, top)
 
 
 def parse_cardio(lines, prof) -> list[dict]:
-    ylo, yhi = prof["cardio_y"]
-    txlo, txhi = prof["cardio_time_x"]
-    ixlo, ixhi = prof["cardio_intensity_x"]
-    mxlo, mxhi = prof["cardio_mz_x"]
-    mulo, muhi = prof["cardio_mult_x"]
-    times = sorted(
-        [(y, t) for x, y, t in lines if txlo <= x <= txhi and ylo < y < yhi and re.match(r"^[\.:]?\d", t)],
-        key=lambda z: -z[0],
-    )
-    inten = [(y, t) for x, y, t in lines if ixlo <= x <= ixhi and ylo < y < yhi]
-    mzs = [(y, t) for x, y, t in lines if mxlo <= x <= mxhi and ylo < y < yhi]
-    # The sheet writes the round multiplier as either "x2" or "2x" — accept both.
-    mult = [
-        (y, t) for x, y, t in lines
-        if mulo <= x <= muhi and ylo < y < yhi and re.search(r"^x\s*\d+$|^\d+\s*x$", t.strip().lower())
-    ]
-    rows = []
-    for y, tt in times:
-        iv = min(inten, key=lambda z: abs(z[0] - y))[1] if inten else ""
-        mv = min(mzs, key=lambda z: abs(z[0] - y))[1] if mzs else ""
-        rows.append((y, tt.strip(), intensity(iv), mz(mv)))
-    out = []
-    for i, (y, t, iv, mv) in enumerate(rows):
-        out.append({"time": t, "intensity": iv, "mz": mv})
-        nexty = rows[i + 1][0] if i + 1 < len(rows) else -999
-        for my, mt in mult:
-            if nexty < my < y:
-                m = re.search(r"(\d+)", mt)
-                if m:
-                    out.append({"rounds": f"× {m.group(1)} rounds"})
+    """The cardio table, matched on content rather than column position.
+
+    Every value in this table is drawn from a tiny fixed vocabulary — a
+    duration, one of four intensity words, one of four zone colours, an
+    "x3" multiplier — so each row's cells can be told apart by what they
+    say. That holds across all five page layouts in the corpus, where
+    column positions do not.
+    """
+    band = cardio_band(lines)
+    if not band:
+        return []
+    ylo, yhi = band
+    items = [(x, y, t.strip()) for x, y, t in lines if ylo < y < yhi and t.strip()]
+    if not items:
+        return []
+
+    # Group into visual rows: a row's cells share a baseline within a point
+    # or two, and rows sit ~16-25pt apart.
+    rows: list[list[tuple[float, float, str]]] = []
+    for it in sorted(items, key=lambda z: -z[1]):
+        if rows and abs(rows[-1][0][1] - it[1]) <= 6:
+            rows[-1].append(it)
+        else:
+            rows.append([it])
+
+    out: list[dict] = []
+    for row in rows:
+        row.sort(key=lambda z: z[0])
+        texts = [t for x, y, t in row]
+        mult = next((m for t in texts for m in [MULT_RE.match(t)] if m), None)
+        if mult and len(texts) == 1:
+            out.append({"rounds": f"× {mult.group(1) or mult.group(2)} rounds"})
+            continue
+        time = next((t for t in texts if TIME_RE.match(t)), None)
+        if not time:
+            continue
+        mzv = next((t for t in reversed(texts)
+                    if t.lower().rstrip(".") in MZ_WORDS), "")
+        # An effort cell either names an effort or scores it out of ten —
+        # 06/09 reads "Blue - 6/10", a colour typed where the word belongs.
+        iv = next((t for t in texts
+                   if t is not time and t != mzv
+                   and (any(w in t.lower() for w in INT_WORDS)
+                        or re.search(r"\d\s*/\s*10", t))), "")
+        iv_text = intensity(iv) if iv else ""
+        mz_text = mz(mzv) if mzv else ""
+        # One sheet prints "Easy" in the colour column. Where the colour is
+        # missing or is plainly an effort word, the effort number fixes it.
+        if (not mz_text or mz_text.lower() in INT_WORDS) and iv_text:
+            em = re.search(r"(\d+)\s*/\s*10", iv_text)
+            if em:
+                mz_text = ZONE_OF_EFFORT.get(int(em.group(1)), mz_text)
+            else:
+                # 09/21's last row prints the effort but no colour at all.
+                mz_text = ZONE_OF_WORD.get(iv_text.split()[0].lower(), mz_text)
+        out.append({"time": time, "intensity": iv_text, "mz": mz_text})
     return out
 
 
@@ -360,7 +436,7 @@ def parse_ladder(lines):
             continue
         if (down and cand < start) or (up and cand > start) or (not down and not up):
             return (start, cand, step)
-    return (start, None, step)
+    return (start, None, step, "down" if down else "up" if up else None)
 
 
 def parse_warmup(lines, prof) -> list[str]:
@@ -406,8 +482,8 @@ def parse_pdf(pdf_path: Path, canon) -> tuple[list[dict], list[str]]:
                        col_exercises(L, *prof["rack_name_x"], rhy0))
         # Some sheets state one rep count for the whole floor in the notes
         # rather than per movement. Without this the count is simply lost.
-        blanket = next((m.group(1) for x, y, t in L
-                        for m in [BLANKET_REPS_RE.match(t.strip())] if m), None)
+        blanket = next((m.group(1) or m.group(2) for x, y, t in L
+                        for m in [BLANKET_REPS_RE.search(t.strip())] if m), None)
         guessed = False
         result = parse_format(L, alltext, has_reps or bool(blanket))
         if len(result) == 3:
@@ -423,7 +499,10 @@ def parse_pdf(pdf_path: Path, canon) -> tuple[list[dict], list[str]]:
         rhy = header_y(L, "RACK", *prof["rack_header_x"])
 
         exs = []
-        blanket_tok = f"({blanket})" if blanket and not has_reps else None
+        # A sheet that states one count for every move fills in the cells it
+        # left blank — on 01/26 five movements are tokened "(8e)" and the
+        # sixth is simply missing one.
+        blanket_tok = f"({blanket})" if blanket else None
         for nm, rep in col_exercises(L, *prof["bench_name_x"], bhy):
             rep = rep or blanket_tok
             exs.append({"name": canon(nm), "reps": reptext(rep, kind, ladder), "station": "\U0001F3CB️ Bench"})
@@ -434,6 +513,15 @@ def parse_pdf(pdf_path: Path, canon) -> tuple[list[dict], list[str]]:
         cardio = parse_cardio(L, prof)
         if kind == "BENCHMARK" and not cardio:
             cardio = [{"rounds": "BENCHMARK TEST · MAX DISTANCE"}]
+        # The January 2027 layout moved the cardio columns ~70pt and every
+        # one of its days lost the intensity and zone silently. Never again:
+        # an incomplete table is reported, not shipped.
+        if kind != "BENCHMARK":
+            rows = [r for r in cardio if "time" in r]
+            if not rows:
+                problems.append(f"{iso} has no cardio rows — check the table")
+            elif any(not r.get("intensity") or not r.get("mz") for r in rows):
+                problems.append(f"{iso} cardio row missing an effort or zone")
 
         day = {
             "date": iso,
