@@ -118,11 +118,23 @@ def rename_library(path: Path, corrections: Path = DEFAULT_CORRECTIONS) -> int:
     if not renames:
         return 0
     lib = json.loads(path.read_text(encoding="utf-8"))
+    existing = {e["name"] for e in lib["exercises"]}
     n = 0
+    kept = []
     for entry in lib["exercises"]:
-        if entry["name"] in renames:
-            entry["name"] = renames[entry["name"]]
+        target = renames.get(entry["name"])
+        if target and target in existing:
+            # The corrected spelling is already an entry of its own, so the
+            # misspelled one is a duplicate, not something to rename onto
+            # top of it. Drop it instead of minting a second copy.
             n += 1
+            continue
+        if target:
+            entry["name"] = target
+            n += 1
+        kept.append(entry)
+    lib["exercises"] = kept
+    lib["exercise_count"] = len(kept)
     if n:
         path.write_text(json.dumps(lib, ensure_ascii=False, indent=1), encoding="utf-8")
     return n

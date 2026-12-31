@@ -27,6 +27,7 @@ import argparse
 import copy
 import json
 import re
+from datetime import date
 from pathlib import Path
 
 import pypdf
@@ -71,6 +72,10 @@ COL_NAMES = ("label", "name", "setsreps", "notes", "time")
 # enumerate ("Place Bench Against Wall in the GAP", "Bench stored in the
 # GAP against Wall", "Bench in GAP against WALL") — just require "Bench"
 # and one of the station names to both appear somewhere in the row.
+class NotAWorkoutPage(ValueError):
+    """A page that looks like it has a header but carries no workout."""
+
+
 INSTRUCTION_RE = re.compile(r"(?=.*\bBench\b)(?=.*\b(?:Wall|GAP|RACK|ALLEY)\b)", re.I)
 
 # A wrapped cell's last line can dip ~1pt past its row rect into the next
@@ -130,6 +135,13 @@ def parse_header(raw: str, year: int, fallback_ym: tuple[int, int] | None = None
     # differently-named block ("Pump B<n>") showed up starting August —
     # don't assume the word, just match "<Word> B<digit>...".
     lm = re.search(r"([A-Za-z]+\s*B\d.*|Benchmark\s*Day\s*\d+)", rest, re.I)
+    if not lm:
+        # No block label at all. Every workout page carries one; a divider
+        # page can still open with words the header matcher likes ("WEEK 3:
+        # THE TARGET SET", "WEEK 4 (JAN 25 - JAN 31) | THE START OF A NEW
+        # 3-WEEK CYCLE"). Say so plainly so the caller skips the page
+        # instead of dying on it.
+        raise NotAWorkoutPage(f"no block label in page header {raw!r}")
     date_part = rest[: lm.start()].strip(" -–")
     label = re.sub(r"\s+", " ", lm.group(1).strip())
 
@@ -202,12 +214,22 @@ def find_header_line(lines) -> str | None:
 
 def find_session_notes(lines, table_header_top: float, cols) -> str:
     """The paragraph beside the 'Session / Notes' label, above the table header row."""
-    # Bound above by the "Session"/"Notes" label itself — otherwise the
-    # "studio lft" logo text (also in the paragraph's column, further up the
-    # page) leaks in.
+    # Bound above by the page's own "Week N ..." header line: the notes
+    # always sit between it and the table, and the "studio lft" logo — the
+    # thing this bound exists to keep out — sits above it.
+    #
+    # The "Session"/"Notes" label is NOT the bound. It is vertically centred
+    # in its cell, so a tall notes block starts well above it: the January
+    # 2027 sheets open with an OVERVIEW paragraph that sat four lines higher
+    # and was being thrown away, leaving the note starting mid-sentence.
     divider = cols["name"][0]
-    label_ys = [y for x0, y, x1, t in lines if x0 < divider and t.strip() in ("Session", "Notes")]
-    ceiling = max(label_ys) + 8 if label_ys else 1e9
+    header_ys = [y for x0, y, x1, t in lines
+                 if re.match(r"^(Week\s*\d+|B-Mark|Deload)", t.strip(), re.I)]
+    if header_ys:
+        ceiling = min(header_ys) - 2
+    else:
+        label_ys = [y for x0, y, x1, t in lines if x0 < divider and t.strip() in ("Session", "Notes")]
+        ceiling = max(label_ys) + 8 if label_ys else 1e9
     # Bound below by the table header row's top edge, which IS this cell's
     # bottom edge. The paragraph's last line lands within a point of that
     # boundary — above it in some months' layouts, a hair below it in
@@ -647,7 +669,57 @@ def _name_y_bounds_for_rows(rows_in_section, row_rects, is_instruction, is_empty
         return {}
 
     link_ys = [y for x, y, uri in section_links]
+
+    # Which line of a wrapped name the demo-video link anchors to differs
+    # between exports: through December 2026 it sat on the name's FIRST
+    # line, from January 2027 on its LAST. Guessing wrong shifts every name
+    # in the section by a row, so build the windows both ways and keep
+    # whichever reads back as a cleaner set of names (see _score_names).
+    top_bounds = _link_bounds(real_rows, link_ys, row_rects, is_instruction,
+                               all_links, content_lines, cols, anchor="first")
+    bottom_bounds = _link_bounds(real_rows, link_ys, row_rects, is_instruction,
+                                  all_links, content_lines, cols, anchor="last")
+    if _score_names(bottom_bounds, content_lines, cols) > _score_names(top_bounds, content_lines, cols):
+        return bottom_bounds
+    return top_bounds
+
+
+def _score_names(bounds, content_lines, cols) -> int:
+    """How plausible a set of name windows is, as a whole.
+
+    A section's exercises are distinct and each has a name, so the right
+    windowing yields one non-empty, non-repeating name per row. The wrong
+    one leaves rows empty and smears a name across two. Length is not a
+    signal: some names really are long ("Double Trouble: KB clean, KB
+    squat, KB RDL, Hop x 3e from BSS").
+    """
+    names = [col_text(content_lines, *cols["name"], lo, hi) for lo, hi in bounds.values()]
+    score = sum(1 for n in names if n)
+    score -= sum(1 for n in names if n and names.count(n) > 1)
+    # A fragment of one row's name reappearing inside another's is the
+    # signature of a window that straddles two rows.
+    score -= sum(1 for i, a in enumerate(names) if a
+                 for j, b in enumerate(names) if i != j and b and a != b and a in b)
+    # The sharpest tell, and the one that breaks ties: a window shifted by a
+    # row opens each name with the tail of the name above it
+    # ("Countermovement Jump w/ stick" followed by "stick Barbell Front
+    # Squat"). Correctly split names never hand a word over like that.
+    for a, b in zip(names, names[1:]):
+        if a and b and a.split()[-1].lower() == b.split()[0].lower():
+            score -= 2
+    return score
+
+
+def _link_bounds(real_rows, link_ys, row_rects, is_instruction, all_links,
+                  content_lines, cols, anchor) -> dict:
     bounds = {}
+    if anchor == "last":
+        for i, (lbl, ry0, ry1) in enumerate(real_rows):
+            # The link ends this row's name, so the name runs from there up
+            # to just under where the row above's name ended.
+            top = (link_ys[i - 1] - 3) if i else ry1 + 3
+            bounds[(lbl, ry0, ry1)] = (link_ys[i] - 3, top)
+        return bounds
     for i, (lbl, ry0, ry1) in enumerate(real_rows):
         top = link_ys[i]
         if i + 1 < len(link_ys):
@@ -685,12 +757,15 @@ def _name_y_bounds_for_rows(rows_in_section, row_rects, is_instruction, is_empty
 
 
 def parse_page(page, canon, links: list[tuple[float, float, str]] | None = None,
-                fallback_ym: tuple[int, int] | None = None) -> dict | None:
+                fallback_ym: tuple[int, int] | None = None, year: int = 2026) -> dict | None:
     lines = page_lines(page)
     header_raw = find_header_line(lines)
     if not header_raw:
         return None
-    header = parse_header(header_raw, year=2026, fallback_ym=fallback_ym)
+    try:
+        header = parse_header(header_raw, year=year, fallback_ym=fallback_ym)
+    except NotAWorkoutPage:
+        return None
 
     # Section-header text can dip a point or so past its own bar into the
     # row directly below (same font-descender effect as a wrapped cell's
@@ -901,14 +976,29 @@ def strip_internal_keys(parsed: dict) -> None:
         sec["exercises"] = [{k: v for k, v in ex.items() if not k.startswith("_")} for ex in sec["exercises"]]
 
 
+def year_of(pdf_path: Path) -> int:
+    """The calendar year a monthly export covers.
+
+    Taken from the filename, which has carried the year on every export so
+    far ("STUDIO LFT Programming January 2027.pdf"). The page headers can't
+    be trusted for it: most leave the year off entirely, and the one sheet
+    that printed it had it wrong (a December 2026 sheet reading "Jan 2026"
+    for days that fall in 2027). Falls back to this year if the name has no
+    four-digit year in it.
+    """
+    years = re.findall(r"\b(20\d{2})\b", pdf_path.name)
+    return int(years[-1]) if years else date.today().year
+
+
 def parse_pdf(pdf_path: Path, canon) -> list[dict]:
     pages = list(extract_pages(str(pdf_path)))
     all_links = extract_video_links(pdf_path)
+    year = year_of(pdf_path)
     days = []
     last_ym = None
     for i, page in enumerate(pages):
         page_links = list(all_links[i])
-        parsed = parse_page(page, canon, page_links, fallback_ym=last_ym)
+        parsed = parse_page(page, canon, page_links, fallback_ym=last_ym, year=year)
         if not parsed:
             continue
         last_date = parsed["header"]["dates"][-1]
